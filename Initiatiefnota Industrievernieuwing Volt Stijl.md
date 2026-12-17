@@ -1,4 +1,3 @@
----
 
 # Volt | Initiatiefnota Industrievernieuwing
 *Een toekomstbestendige en duurzame industrie voor Nederland en Europa*
