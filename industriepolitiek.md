@@ -1,5 +1,5 @@
 
-## Volt en de industrie
+# Volt en de industrie
 
 Aanzet tot de formulering van een initiatiefnota “Toekomstbestendige industrie en groene economie (door middel van AI)”
 
@@ -34,60 +34,155 @@ Zelfverklaard werkt Volt fact-based en data-driven. Fact-based: gebaseerd op wat
 
 **Het pad door dit document:** Keuze → Feiten → Visie → Doorrekening. We vertrekken vanuit de opdracht, leggen de feiten op tafel, laten bij de visie fact-based bewust los maar blijven data-driven, en keren met de doorrekening terug naar rekenen met data.
 
-## Inhoud
+¹ Relevante rapporten, zie sectie “Criterium c. De Nederlandse maakindustrie, kansen?” in BIJLAGE VI
 
-1. Samenvatting...3
-2. Doel van dit document, achtergrond...3
+## Inhoudsopgave
 
-¹ Relevante rapporten, zie sectie “Criterium c. De Nederlandse maakindustrie, kansen?” in BIJLAGE VI--- Page 2 ---
+  - [Leeswijzer: welk soort tekst lees je?](#leeswijzer-welk-soort-tekst-lees-je)
+- [1. Samenvatting](#1-samenvatting)
+- [2. Doel van dit document, achtergrond](#2-doel-van-dit-document-achtergrond)
+- [3. De twee kanten van de AI-medaille](#3-de-twee-kanten-van-de-ai-medaille)
+- [4. Kansen algemeen, kennis en kunde](#4-kansen-algemeen-kennis-en-kunde)
+- [5. (AI-)infrastructuur, water](#5-ai-infrastructuur-water)
+- [6. Energie, groen](#6-energie-groen)
+- [7. Productiviteit en AI-gebruik](#7-productiviteit-en-ai-gebruik)
+  - [Overige inhoud:](#overige-inhoud)
+- [8. AI-technologie, kansen specifiek](#8-ai-technologie-kansen-specifiek)
+  - [I. Kleur per laag (wie domineert)](#i-kleur-per-laag-wie-domineert)
+  - [II. Per sector](#ii-per-sector)
+- [9. Autonomie, toekomstbestendig](#9-autonomie-toekomstbestendig)
+- [10. Financiën](#10-financiën)
+- [11. Staand beleid](#11-staand-beleid)
+- [12. Waar staan we nu?](#12-waar-staan-we-nu)
+- [13. Bouwstenen voor de initiatiefnota](#13-bouwstenen-voor-de-initiatiefnota)
+  - [13.1 Kern: de maakindustrie als leverancier van de transities](#131-kern-de-maakindustrie-als-leverancier-van-de-transities)
+  - [13.2 Wat het oplevert voor economie en samenleving](#132-wat-het-oplevert-voor-economie-en-samenleving)
+  - [13.3 Ondersteunende bouwstenen](#133-ondersteunende-bouwstenen)
+- [14. Volt-AI (werktitel)](#14-volt-ai-werktitel)
+  - [14.1 Het knooppunt](#141-het-knooppunt)
+  - [14.2 AI als dirigent](#142-ai-als-dirigent)
+  - [14.3 Fasering](#143-fasering)
+  - [14.4 Europees](#144-europees)
+  - [14.5 Drie invalshoeken, één verhaal](#145-drie-invalshoeken-één-verhaal)
+- [15. Doorrekening van het knooppunt](#15-doorrekening-van-het-knooppunt)
+  - [15.1 Aanpak](#151-aanpak)
+  - [15.2 Uitkomsten](#152-uitkomsten)
+  - [15.3 Kan de maakindustrie het leveren?](#153-kan-de-maakindustrie-het-leveren)
+  - [15.4 Conclusie](#154-conclusie)
+  - [15.5 Wat de fractie nog moet wegen](#155-wat-de-fractie-nog-moet-wegen)
+- [BIJLAGE I — Kansenmatrix AI voor EU en Nederland](#bijlage-i-kansenmatrix-ai-voor-eu-en-nederland)
+  - [Kansenmatrix AI voor EU en Nederland](#kansenmatrix-ai-voor-eu-en-nederland)
+  - [Waar liggen kansen in de AI-keten voor de acht sectoren van de nota? (v1.0)](#waar-liggen-kansen-in-de-ai-keten-voor-de-acht-sectoren-van-de-nota-v10)
+  - [Leeswijzer](#leeswijzer)
+  - [A1. Conclusies en kansen](#a1-conclusies-en-kansen)
+  - [A2. Ingedikte matrix](#a2-ingedikte-matrix)
+  - [Bijlagen](#bijlagen)
+  - [Bijlage 1. Volledige matrix](#bijlage-1-volledige-matrix)
+  - [1a. Waarom deze indeling in landen](#1a-waarom-deze-indeling-in-landen)
+    - [2.3 Laag 3. Modellen](#23-laag-3-modellen)
+    - [2.5 Laag 5. Data en vaardigheden](#25-laag-5-data-en-vaardigheden)
+  - [Bijlage 3. Onderbouwing gebruik](#bijlage-3-onderbouwing-gebruik)
+    - [3.1 Wat is “AI-gebruik”?](#31-wat-is-ai-gebruik)
+    - [3.2 Hoe Nederland en de EU zich meten](#32-hoe-nederland-en-de-eu-zich-meten)
+    - [3.3 Vraag per sector](#33-vraag-per-sector)
+  - [Bijlage 4. Bronnen](#bijlage-4-bronnen)
+- [BIJLAGE II — Mondiaal AI-gebruik](#bijlage-ii-mondiaal-ai-gebruik)
+  - [Mondiaal AI-gebruik](#mondiaal-ai-gebruik)
+  - [1. Wat betekent “AI-gebruik”?](#1-wat-betekent-ai-gebruik)
+  - [Definities van de belangrijkste bronnen](#definities-van-de-belangrijkste-bronnen)
+  - [2. AI-gebruik door bedrijven](#2-ai-gebruik-door-bedrijven)
+    - [2.1 De best vergelijkbare cijfers (Eurostat/OECD-methode)](#21-de-best-vergelijkbare-cijfers-eurostatoecd-methode)
+    - [2.2 Ontwikkeling in de tijd: EU en Nederland](#22-ontwikkeling-in-de-tijd-eu-en-nederland)
+    - [2.3 Nationale statistiek buiten de EU](#23-nationale-statistiek-buiten-de-eu)
+    - [2.4 China: geen vergelijkbare meting](#24-china-geen-vergelijkbare-meting)
+    - [2.5 Commerciële enquêtes: hoog, maar niet representatief](#25-commerciële-enquêtes-hoog-maar-niet-representatief)
+    - [3.1 Europa: Nederland in de kopgroep](#31-europa-nederland-in-de-kopgroep)
+    - [3.2 Wereldwijde vergelijking](#32-wereldwijde-vergelijking)
+  - [4. Waarom de cijfers zo ver uiteenlopen](#4-waarom-de-cijfers-zo-ver-uiteenlopen)
+  - [5. Wat betekent dit voor Nederland en de EU?](#5-wat-betekent-dit-voor-nederland-en-de-eu)
+  - [6. Wat ontbreekt](#6-wat-ontbreekt)
+  - [Bronnen](#bronnen)
+  - [Officiële statistiek](#officiële-statistiek)
+  - [Wetenschappelijk en centrale banken](#wetenschappelijk-en-centrale-banken)
+  - [Commercieel en zelfgerapporteerd](#commercieel-en-zelfgerapporteerd)
+- [BIJLAGE III — Verhouding tot staand beleid](#bijlage-iii-verhouding-tot-staand-beleid)
+  - [Verhouding tot staand beleid](#verhouding-tot-staand-beleid)
+    - [III.1 Overzicht](#iii1-overzicht)
+    - [III.2 Domeinen van het kabinet en onze matrixsectoren](#iii2-domeinen-van-het-kabinet-en-onze-matrixsectoren)
+    - [III.3 Vergelijking per onderwerp](#iii3-vergelijking-per-onderwerp)
+    - [III.4 Bronnen](#iii4-bronnen)
+- [BIJLAGE IV — Doorrekening en maakbaarheid knooppunt](#bijlage-iv-doorrekening-en-maakbaarheid-knooppunt)
+  - [Doorrekening en maakbaarheid knooppunt](#doorrekening-en-maakbaarheid-knooppunt)
+    - [IV.1 Werkwijze](#iv1-werkwijze)
+    - [IV.2 Varianten](#iv2-varianten)
+    - [IV.3 Uitkomsten (basisscenario)](#iv3-uitkomsten-basisscenario)
+    - [IV.4 Bandbreedte: gunstig en ongunstig](#iv4-bandbreedte-gunstig-en-ongunstig)
+    - [IV.5 Wanneer loont de SMR?](#iv5-wanneer-loont-de-smr)
+    - [IV.6 Wat het meest uitmaakt](#iv6-wat-het-meest-uitmaakt)
+    - [IV.7 Vereenvoudigingen](#iv7-vereenvoudigingen)
+    - [IV.8 De belangrijkste invoer](#iv8-de-belangrijkste-invoer)
+    - [IV.9 Maakbaarheidstoets](#iv9-maakbaarheidstoets)
+    - [IV.10 Wat de maakbaarheidstoets zegt](#iv10-wat-de-maakbaarheidstoets-zegt)
+    - [IV.11 Controlepunten](#iv11-controlepunten)
+- [BIJLAGE V — Opdracht initiatiefnota](#bijlage-v-opdracht-initiatiefnota)
+  - [OPDRACHT INITIATIEFNOTA](#opdracht-initiatiefnota)
+  - [Toekomstbestendige industrie en groene economie](#toekomstbestendige-industrie-en-groene-economie)
+  - [Aanleiding](#aanleiding)
+  - [Doel en centrale vraag](#doel-en-centrale-vraag)
+  - [Wat de nota bevat](#wat-de-nota-bevat)
+  - [Richting](#richting)
+  - [Drie invalshoeken, één verhaal](#drie-invalshoeken-één-verhaal)
+  - [Vorm en communicatie](#vorm-en-communicatie)
+- [BIJLAGE VI — Volt en de industrie](#bijlage-vi-volt-en-de-industrie)
+  - [Volt en de industrie](#volt-en-de-industrie)
+  - [Staand beleid](#staand-beleid)
+  - [Toekomstvisie voor de Europese samenleving in haar fysieke omgeving](#toekomstvisie-voor-de-europese-samenleving-in-haar-fysieke-omgeving)
+  - [Toekomstvisie voor de Europese industrie](#toekomstvisie-voor-de-europese-industrie)
+  - [Constatering](#constatering)
+  - [Analyse](#analyse)
+  - [Criterium a. Grote krachten in en eigen dynamiek van de waardeketen](#criterium-a-grote-krachten-in-en-eigen-dynamiek-van-de-waardeketen)
+  - [Criterium b. De EU maakindustrie, kansen?](#criterium-b-de-eu-maakindustrie-kansen)
+  - [Interessante observaties:](#interessante-observaties)
+  - [Conclusie](#conclusie)
+  - [Industriepolitiek en visie](#industriepolitiek-en-visie)
+    - [a) Technische overkoepelende thema’s over de subsectoren heen](#a-technische-overkoepelende-themas-over-de-subsectoren-heen)
+    - [b) Vervuilende energie-intensieve subsectoren met een te groot ruimtebeslag uitfaseren](#b-vervuilende-energie-intensieve-subsectoren-met-een-te-groot-ruimtebeslag-uitfaseren)
+    - [c) Maakindustrie subsectoren met toekomstperspectief](#c-maakindustrie-subsectoren-met-toekomstperspectief)
+  - [Wennink](#wennink)
+  - [Nederlandse overheid](#nederlandse-overheid)
+  - [Veiligheid en gezondheid Europese infrastructuur](#veiligheid-en-gezondheid-europese-infrastructuur)
+  - [Next steps?](#next-steps)
+  - [Appendix I](#appendix-i)
+  - [1. Volt Nederland Verkiezingsprogramma 2025](#1-volt-nederland-verkiezingsprogramma-2025)
+  - [Opbouw van nieuwe duurzame industrie](#opbouw-van-nieuwe-duurzame-industrie)
+  - [Innovatie en technologie](#innovatie-en-technologie)
+  - [Energie en fossiele industrie](#energie-en-fossiele-industrie)
+  - [Circulaire economie](#circulaire-economie)
+  - [Digitale en technologische infrastructuur](#digitale-en-technologische-infrastructuur)
+  - [2. Volt Europa – Moonshot Programma](#2-volt-europa-moonshot-programma)
+  - [Investeringen in innovatie en industrie](#investeringen-in-innovatie-en-industrie)
+  - [Europese industriële strategie](#europese-industriële-strategie)
+  - [Europese financiering en kapitaal](#europese-financiering-en-kapitaal)
+  - [Groene economie](#groene-economie)
+  - [Strategische technologie](#strategische-technologie)
+  - [Grondstoffenbeleid](#grondstoffenbeleid)
+  - [Klimaattransitie](#klimaattransitie)
+  - [3. Belangrijkste punten uit recente debatten](#3-belangrijkste-punten-uit-recente-debatten)
+  - [Europese industrie en concurrentie](#europese-industrie-en-concurrentie)
+  - [Verduurzaming en industriebeleid](#verduurzaming-en-industriebeleid)
+  - [Strategische keuzes voor Nederland](#strategische-keuzes-voor-nederland)
+  - [Nieuwe industriële sectoren](#nieuwe-industriële-sectoren)
+  - [Energie-infrastructuur](#energie-infrastructuur)
+  - [Investeringsklimaat](#investeringsklimaat)
+  - [Appendix II](#appendix-ii)
+    - [GLOBAL](#global)
+    - [EUROPEAN UNION](#european-union)
+  - [Appendix III](#appendix-iii)
+  - [Appendix IV](#appendix-iv)
+  - [Appendix V](#appendix-v)
+  - [Samenvatting Volt analyse Wennink rapport](#samenvatting-volt-analyse-wennink-rapport)
 
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-accelerate fast !
-
-3. De twee kanten van de AI-medaille ... 4
-4. Kansen algemeen, kennis en kunde ... 4
-5. (AI-)infrastructuur, water... 5
-6. Energie, groen... 5
-7. Productiviteit en AI-gebruik... 6
-8. AI-technologie, kansen specifiek... 7
-9. Autonomie, toekomstbestendig ... 9
-10. Financiën ... 9
-11. Staand beleid... 9
-12. Waar staan we nu? ... 10
-13. Bouwstenen voor de initiatiefnota ... 10
-13.1 Kern: de maakindustrie als leverancier van de transities ... 11
-13.2 Wat het oplevert voor economie en samenleving ... 12
-13.3 Ondersteunende bouwstenen... 13
-14. Volt-AI (werktitel) ... 13
-14.1 Het knooppunt... 13
-14.2 AI als dirigent ... 14
-14.3 Fasering... 14
-14.4 Europees... 15
-14.5 Drie invalshoeken, één verhaal... 15
-15. Doorrekening van het knooppunt ... 15
-15.1 Aanpak... 15
-15.2 Uitkomsten ... 15
-15.3 Kan de maakindustrie het leveren? ... 16
-15.4 Conclusie... 16
-15.5 Wat de fractie nog moet wegen ... 16
-BIJLAGE I – Kansenmatrix AI voor EU en Nederland ... 18
-BIJLAGE II – Mondiaal AI-gebruik ... 43
-BIJLAGE III – Verhouding tot staand beleid ... 55
-BIJLAGE IV – Doorrekening en maakbaarheid knooppunt ... 58
-BIJLAGE V – Opdracht initiatiefnota ... 65
-BIJLAGE VI – Volt en de industrie ... 70
-
-2 / 111--- Page 3 ---
-
-**Volt Engineers**
-www.voltengineers.org
-
-Think big, start small,
-accelerate fast !
+---
 
 ## 1. Samenvatting
 
@@ -115,18 +210,9 @@ Dit document, in een verdiepingsslag van de keuze c), zoomt vervolgens “wedero
 
 de maakindustrie gericht op AI.
 
-3 / 111--- Page 4 ---
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-accelerate fast !
-
 Met de bouwstenen in paragraaf 13 en verder is dit document de laatste tussenstap naar de initiatiefnota.
 
-# 3. De twee kanten van de AI-medaille
+## 3. De twee kanten van de AI-medaille
 
 KEUZE — wat de fractie of VE heeft gekozen
 
@@ -136,28 +222,19 @@ In deze metafoor is de technische, economische aanbeveling no. 17 uit de bestaan
 
 [Extracted image: /home/user/tool-results/ocr/e03191ad-fbed-5460-ae10-f3de29385500/images/004-001-img-0.jpeg]
 
-# 4. Kansen algemeen, kennis en kunde
+## 4. Kansen algemeen, kennis en kunde
 
 FEITEN — wat nu is, met bron
 
-4 / 111--- Page 5 ---
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-accelerate fast !
-
 In het document “Een aanzet tot de formulering van industriepolitiek voor Volt-Europa en Volt-Nederland” (copie in BIJLAGE VI) is geïnventariseerd welke technologie-clusters in welke landen, wereldwijd, in Europa en in Nederland bestaan. Daarbij is ook gekeken naar de bestaande ontwikkelpaden en kansen voor technologieën die nog in de kinderschoenen staan, die potentieel bieden naar succes. Vergroening is nadrukkelijk belicht. Europa en zeker ook Nederland hebben een uitstekende uitgangspositie. Zowel met kennis van technologieën als met capaciteit tot productontwikkeling en projectimplementatie meet Europa zich met wereldspelers buiten ons continent.
 
-# 5. (AI-)infrastructuur, water
+## 5. (AI-)infrastructuur, water
 
 FEITEN — wat nu is, met bron
 
 Bij infrastructuur m.b.t. AI moet gedacht worden aan o.a. AI-datacenters (AI-fabrieken), de voorziening in energie- en koelingsbehoefte (deze laatste d.m.v. water). Klassiek wordt in elektrische energiebehoefte voorzien door het elektriciteitsnet. De huidige netcongestie en jarendurende uitbreiding vormen echter een blokkade, evenals de beperkte beschikbaarheid van koelwater. In Nederland remmen netcongestie en de bouwstop voor datacenters in Amsterdam de groei; de AI-fabriek in Groningen is klein (ca. 1.800 GPU’s, vol in bedrijf in 2028) (BIJLAGE I). Het vraagstuk van koelwater is nog open.
 
-# 6. Energie, groen
+## 6. Energie, groen
 
 FEITEN — wat nu is, met bron
 
@@ -168,14 +245,6 @@ Volt gaat ervan uit dat zon en wind alleen niet in de groeiende vraag naar elekt
 ² Small Modular Reactor https://en.wikipedia.org/wiki/Small_modular_reactor
 
 ³ France 2030, oproep innovatieve kernreactoren, Thorizon onder de laureaten: DGE (21 maart 2024), Orano (25 maart 2024)
-
-5 / 111--- Page 6 ---
-
-**Volt Engineers**
-www.voltengineers.org
-
-*Think big, start small,
-accelerate fast !*
 
 in 2034. Het kabinet verwacht commerciële reactoren van dit type (generatie IV) niet vóór 2040. Het beloofde voordeel is dat je kunt spreken van productontwikkeling en niet van eenmalige projecten, zoals bij de grote conventionele kerncentrales. Productontwikkeling biedt door schaaleffecten efficiency en daarmee kostenvoordelen en veel kortere time-to-market, de inzetbaarheid.
 
@@ -207,16 +276,7 @@ Hoe NL en de EU zich meten:
 
 ⁴ Een van de redenen dat industriële grootverbruikers niet overstappen naar groene energie is dat er nog geen alternatief is voor warmte voorhanden is, anders dan uit het verbranden van fossiele brandstoffen.
 
-6 / 111--- Page 7 ---
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-accelerate fast !
-
-# Overige inhoud:
+### Overige inhoud:
 
 - Acht redenen waarom de cijfers zo ver uiteenlopen, met een vuistregel voor gebruik.
 - Een overzichtstabel NL / EU / VS / China.
@@ -226,7 +286,7 @@ De kernconclusie van deze studie: in gebruik loopt Nederland niet achter. De Eur
 
 Zie in dit verband de volgende paragraaf.
 
-# 8. AI-technologie, kansen specifiek
+## 8. AI-technologie, kansen specifiek
 
 FEITEN — wat nu is, met bron
 
@@ -255,15 +315,6 @@ De onderstaande “ingedikte” kansenmatrix toont in overview waar de kansen c.
 
 ⁵ Deze subsectoren van de maakindustrie staan in de Opdracht Initiatiefnota in BIJLAGE V
 
-7 / 111--- Page 8 ---
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-accelerate fast !
-
 |  Al-Ketenlaag \ Sector | Hoogwaar- dige maak- industrie | Digitale technologie | Circulaire productie | Bio-Tech | Voedsel- en klimaattech -nologie | Half- geleiders | Batterijen en energie- opslag | Defensie- technologie  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  Hardware | ★ | ◆ | – | – | ★ | ★ | ★ | ★  |
@@ -280,7 +331,7 @@ De volledige analyse in BIJLAGE I is zeer uitgebreid. Neem er de tijd voor. Heef
 
 Kernconclusie: Europa heeft de onderkant en de bovenkant van de Al-keten in handen, maar de VS beheersen het midden. De kans voor Europa ligt in het verbinden van die twee uiteinden, sector voor sector.
 
-# I. Kleur per laag (wie domineert)
+### I. Kleur per laag (wie domineert)
 
 |  Laag | Wie domineert  |
 | --- | --- |
@@ -297,18 +348,9 @@ In laag 2 en 3 is de VS dominant in 13 van de 16 cellen. Dat is de structurele a
 
 China is opvallend klein. Het domineert alleen bij robots (S1) en batterijen (S7).
 
-# II. Per sector
+### II. Per sector
 
 Sterkst: Halfgeleiders (S6) en Voedsel en klimaat (S5). Daar heeft Europa de leiding in meerdere lagen en staat er overal een ★.
-
-8 / 111--- Page 9 ---
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-accelerate fast !
 
 Tussenpositie: Bio-Tech (S4). Europa heeft de leiding in toepassingen en data. Voor de modellen is het VK de partner.
 
@@ -318,19 +360,19 @@ Zwakst: Batterijen (S7) en Circulair (S3). Hier domineren China en de partners, 
 
 Hiermee is plausibel gemaakt dat te ontwikkelen beleid in de vorm van een nota “Toekomstbestendige industrie en groene economie (door middel van AI)” zinnig is.
 
-# 9. Autonomie, toekomstbestendig
+## 9. Autonomie, toekomstbestendig
 
 FEITEN — wat nu is, met bron
 
 O.a. wordt toekomstbestendigheid verbeterd wanneer autonomie en soevereiniteit een gegeven zijn. Deze termen staan zeer in de belangstelling. Ze betreffen Europese onafhankelijkheid op de vlakken van energie, grondstoffen en kennis en kunde. Wat betreft AI zal duidelijk zijn uit het voorgaande waar de uitdagingen liggen. Maar indien goed opgepakt biedt AI een solide pad naar autonomie/soevereiniteit. Zie de conclusies (A1) en het kader over niet-gelijkgezinde landen (A3) in BIJLAGE I.
 
-# 10. Financiën
+## 10. Financiën
 
 FEITEN — wat nu is, met bron
 
 Verwezen is naar de bestaande initiatiefnota “Hoe de politiek richting moet geven aan kunstmatige intelligentie (AI)” waarin is geïnventariseerd welke bestaande financieringsbronnen er zijn. Die zijn in voldoende mate aanwezig ter stimulering van eerste stappen in (verdere) ontwikkeling van AI. Voor deelname aan een Europese AI-gigafabriek (aanbeveling 17) geldt dat niet: zonder publieke cofinanciering is een bod onwaarschijnlijk (BIJLAGE I).
 
-# 11. Staand beleid
+## 11. Staand beleid
 
 FEITEN — wat nu is, met bron
 
@@ -338,14 +380,6 @@ Sinds het vooronderzoek (BIJLAGE VI) is er veel nieuw AI-beleid verschenen:
 
 - het National AI Deltaplan (november 2025), geschreven door Michiel Bakker en Jelle Prins in opdracht van het ministerie van EZ: 52 aanbevelingen over rekenkracht, adoptie, talent, kapitaal en grip op AI;
 - de Kabinetsvisie op AI "Kiezen voor AI voor iedereen" (6 november 2026): zes domeinen en drie pijlers, € 120 mln voor een Europees AI-project (IPCEI) en een verkenningaar een IPCEI voor robotica en Physical AI met Frankrijk, ter uitvoering van de motie-Dassen (Volt). In het eerste
-
-9 / 111--- Page 10 ---
-
-**Volt Engineers**
-www.voltengineers.org
-
-*Think big, start small,
-accelerate fast !*
 
 kwartaal van 2027 volgen Kamerbrieven over AI-infrastructuur en over regie op datacenterontwikkeling;
 
@@ -381,15 +415,6 @@ Een aanzet tot visie was reeds gedaan tijdens de voorbereidende stappen, na te l
 
 Toekomstvisie voor de Europese samenleving in haar fysieke omgeving
 
-10 / 111--- Page 11 ---
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-accelerate fast !
-
 Een welvarend en autonoom Europa dat met voornamelijk eigen CO₂-vrije energie en grondstoffen op eigen bodem d.m.v. duurzame productieprocessen duurzame producten en diensten ontwerpt, maakt, verantwoord gebruikt en recycleert. Een Europa dat in een florerende economie handelt binnen de unie en met de wereld in zulke producten en diensten. En last but not least een Europa dat, uit welbegrepen eigenbelang, met respect voor alle facetten van de planeet, inclusief klimaat, een gezond leefklimaat in stand houdt en verbetert voor mens, plant en dier.
 
 Dit is een brede visie. Nu toegespitst op AI wordt het:
@@ -400,7 +425,7 @@ Een welvarend en autonoom Europa dat, mede door de gerichte toepassing van AI, m
 
 Wat betreft de inzet van AI hierbinnen hebben wij het onderstaande voor ogen.
 
-# 13.1 Kern: de maakindustrie als leverancier van de transities
+### 13.1 Kern: de maakindustrie als leverancier van de transities
 
 In BIJLAGE VI hebben we geconcludeerd dat Volt de sectoren energie, grondstoffen en basismaterialen niet zelf kan sturen. Wel kan Volt de maakindustrie ondersteunen die deze en andere sectoren belevert. Dat is de kern van onze inzet. De Nederlandse en Europese maakindustrie ontwerpt en maakt, mede met behulp van AI, de installaties en producten waarmee haar klanten hun grote opgaven aanpakken. Wij volgen daarbij de zes domeinen die het kabinet in zijn visie op AI heeft gekozen (6 november 2026). Enkele voorbeelden, verre van uitputtend:
 
@@ -413,18 +438,9 @@ Veiligheid & defensie: edge-chips voor drones, radar en sensoren (BIJLAGE I); on
 
 Alle acht sectoren uit onze kansenmatrix vallen binnen deze zes domeinen (zie BIJLAGE III).
 
-11 / 111--- Page 12 ---
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-accelerate fast !
-
 Deze voorbeelden zijn een greep. Ze laten zien dat er al veel gebeurt, en juist dat is voor ons het argument: waar de kennis, de bedrijven en de clusters aanwezig zijn, liggen de beste kansen voor nieuwe uitvindingen en toepassingen. Volt wil daarom niet louter aansluiten bij wat er is, maar in deze sectoren de volgende generatie installaties en producten laten ontwikkelen. De mogelijkheden reiken veel verder, naar vrijwel elke sector met een grote opgave. De gemeenschappelijke noemer is steeds AI die in installaties en producten is ingebouwd. Dat houdt de inzet gericht, ook al zijn de afnemers divers. Zo wordt de maakindustrie de hefboom in sectoren waar Nederland en dus ook Volt zelf geen grip op heeft.
 
-# 13.2 Wat het oplevert voor economie en samenleving
+### 13.2 Wat het oplevert voor economie en samenleving
 
 - Verdienvermögen en export. Deze installations zijn wereldwijd te verkopen, zoals destijds ons watermanagement. Bestaande voorbeelden in BIJLAGE I.
 - Hoogwaardige werkgelegenheid in de regio. De elf technologieclusters zijn samen goed voor ruim 180.000 banen (BIJLAGE VI, Appendix IV).
@@ -439,15 +455,6 @@ Daaruit volgen zes kernbouwstenen.
 3. Eigen chips voor de industriie. Nederland en de EU ontwikkelen edge-AI-chips met ingebouwde oplossingen voor de industriie: voor sensoren, procesbesturing en vermogenselektronica. NXP, Infineon en STMicro zijn hierin al wereldspelers. ESMC in Dresden produceert vanaf 2027 chips tot 12 nm. Wij kiezen nadrukkelijk Niet voor AI-chips voor datacenters, wantaar is dechterstand Niet in te halen (BIJLAGE I, A1 en 2.1).
 4. Meebouwen aan Europese rekenkracht. Volgens aanbeveling 17 van de bestaande Al-nota doet Nederland alsnog mee aan het Europese initiatief voor Al-gigafabrieken. Zonder publieke cofinanciering is dat Niet haalbaar. Daarnaast krijgen bedrijven toegang tot de Europese Al-fabrieken. Voor de Brainport-regio komt er gedeelde, beveiligde rekenkracht, zDat chipontwerpen en procesdata in eigen hand blijven (BIJLAGE I, 2.2).
 5. Vraag creeren bij de klant. Klanten vergroenen pas als dat loont. Volt stuart waarom de vraag met: een \(\mathrm{CO}_{2}\)-heffing zonder uitzonderingen voor de industriie;
-
-12 / 111--- Page 13 ---
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-accelerate fast !
 
 - afschaffing van fossiele subsidies;
 - steun voor first-of-a-kind-installaties;
@@ -484,15 +491,6 @@ Op één locatie komen samen:
 - **Energie bij de gebruiker:** een kleine modulaire kerncentrale (SMR) levert stroom en warmte direct aan de afnemers, en het net wordt ontlast (Ondersteunende bouwstenen).
 - **Rekenkracht:** een AI-datacenter als vaste afnemer (bouwsteen 4, aanbeveling 17).
 
-13 / 111--- Page 14 ---
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-accelerate fast !
-
 - Restwarmte: de warmte van datacenter en centrale gaat maar het warmtenet, de kassen en de industrié, via industrielle warmtepompen en warmtebatterijen (BIJLAGE I; BIJLAGE VI, Appendix III).
 - Water: stroom en warmte make nontzling möglichk. Het water dient voor koeling en de industrié (zie paragraaf 15).
 
@@ -502,41 +500,33 @@ Het knooppunt: één plek, vier stromen, AI als dirigent
 
 Het knooppunt in één beeld. De SMR (gestippeld) komt er pas later bij, zie Fasering.
 
-# 14.2 AI als dirigent
+### 14.2 AI als dirigent
 
 AI stemt de stromen op elkaar af: hoeveel stroom naar het datacenter gaat, hoeveel warmte naar het net of de kas, en wanneer er water wordt gemaakt. Dat gebeurt met AI-besturing en digitale tweelingen (Siemens, Nederlandse systeemhuizen), vermogenselektronica (Infineon) (BIJLAGE I) en eigen edge-chips (bouwsteen 3). Het knooppunt is daarmee zelf een installatie zoals onze kern die bedoelt: ontworpen en gebouwd door de Europese maakindustrie, met AI erin (bouwsteen 2).
 
-# 14.3 Fasering
+### 14.3 Fasering
 
 2027, aanhaken. In het eerste kwartaal stuart het cabinet Kamerbrieven over Al-infrastructuur en over regie op datacenterontwikkeling. Volt stelt waar voor om neue datacenters volgens het knooppuntprincipe te plannen. De Al-fabriek in Groningen, op duurzame energie en met restwarmte maar een warmtenet, is een eerste aanzet.
 - Rond 2030, het eerste knooppunt. Een eerste knooppunt komt er als first-of-a-kind-installatie, nog zonder SMR, met de instrumenten uit de bouwstenen 1 en 5.
 - Midden jaren 2030 tot 2040, de SMR erbij en uitrollen. Thorizon mikt op een eerste commerciele SMR in Zeeland in 2034; het cabinet verwacht dit type Niet voor 2040. Het knooppunt begint waarom zonder SMR en krijgt die later (variant V3, daarna V4). Daarna volgen modulaire uitrol in Nederland en Europa, en export.
 
-14 / 111--- Page 15 ---
-
-**Volt Engineers**
-www.voltengineers.org
-
-*Think big, start small,*
-*accelerate fast !*
-
-#### 14.4 Europees
+### 14.4 Europees
 
 Volt-AI is Europees van opzet. Thorizon is Nederlands-Frans, en met Frankrijk verkent het kabinet ook een IPCEI voor robotica en Physical AI (motie-Dassen). Europese inkoop maakt de eerste knooppunten mogelijk (bouwsteen 6). Omdat het knooppunt modulair is, is het uitbreidbaar maar ook exporteerbaar, zoals destijds ons watermanagement.
 
-#### 14.5 Drie invalshoeken, één verhaal
+### 14.5 Drie invalshoeken, één verhaal
 
 |  Economisch | Geopolitiek | Duurzaamheid  |
 | --- | --- | --- |
 |  Een nieuw exportproduct voor de maakindustrie; vaste afnemers voor stroom en warmte | Eigen energie, eigen rekenkracht en eigen chips; minder afhankelijk | Restwarmte benut, het net ontlast, CO_{2}-vrije stroom  |
 
-### 15. Doorrekening van het knooppunt
+## 15. Doorrekening van het knooppunt
 
 **DOORREKENING** — of het uit te werken is, en onder welke voorwaarden
 
 Bij de bouwstenen gingen we van data naar visie. Nu gaan we terug naar data. Over 2030 en later bestaan geen feiten, wel data waarop je scenario's bouwt. Daarom rekenen we het knooppunt door: niet om één getal te bewijzen, maar om te laten zien dat het HOE uit te werken is, en onder welke voorwaarden het loont. Zonder rekenen geen scenario's. Het rekenmodel gaat als Excel-bijlage mee, zodat de fractie zelf aan de knoppen kan draaien. Werkwijze, invoer en bronnen staan in BIJLAGE IV.
 
-#### 15.1 Aanpak
+### 15.1 Aanpak
 
 We vergelijken vier varianten met dezelfde installaties los van elkaar: een datacenter op het net zonder warmtebenutting, warmte uit gasketels en ontzilting met netstroom. Het model rekent per winter- en zomerhalfjaar, met prijzen van 2030. Elke invoerwaarde heeft een bron of heet expliciet aanname, en elke waarde heeft een bandbreedte.
 
@@ -545,7 +535,7 @@ We vergelijken vier varianten met dezelfde installaties los van elkaar: een data
 - **V3, EU-gigafabriek zonder SMR:** 150 MW IT, met restwarmte voor 50.000 woningen en 200 ha kassen, en seizoensopslag.
 - **V4, gigafabriek met SMR:** als V3, plus twee SMR-modules.
 
-#### 15.2 Uitkomsten
+### 15.2 Uitkomsten
 
 Basisscenario (middenwaarden), met tussen haakjes de bandbreedte van het ongunstige tot het gunstige scenario. Afgerond; het gaat om ordes van grootte.
 
@@ -555,14 +545,6 @@ Basisscenario (middenwaarden), met tussen haakjes de bandbreedte van het ongunst
 |  Besparing t.o.v. losse installaties, incl. ontlast net (M€; + = goedkoper) | +0,2 (-0,1 tot +0,8) | -61 (-174 tot +31) | +15 (-12 tot +65) | -111 (-364 tot +98)  |
 |  Kosten per vermeden ton (€/t; - = levert geld op) | -150 | 215 | -131 | 195  |
 |  Netcapaciteit die vrijkomt (MW) | 0,4 | 2 | 29 | 129  |
-
-15 / 111--- Page 16 ---
-
-**Volt Engineers**
-www.voltengineers.org
-
-*Think big, start small,
-accelerate fast !*
 
 - **Vergroening: ja.** Elke variant vermijdt CO₂. Een gigafabriek met restwarmte vermijdt ca. 115 kt per jaar, met SMR ca. 570 kt. Ter vergelijking: de hele glastuinbouw stoot ca. 5,2 Mt per jaar uit.
 - **Restwarmte loont nu al.** Bij een gigafabriek is het knooppunt ca. € 15 mln per jaar goedkoper dan losse installaties. Alleen in het ongunstige scenario kost het iets. Of het loont, hangt vooral af van de prijs van gaswarmte, en dus van de CO₂-heffing (bouwsteen 5).
@@ -592,46 +574,19 @@ Niet alles is door te rekenen. Deze punten zijn input voor de fractie:
 - **Locatie en vergunningen:** water, warmteafnemers en een SMR op één plek. De provincie Groningen sloot kernenergie in 2024 per motie uit.
 - **Afbouw van de energie-intensieve industrie** en een kritische blik op de maatwerkafspraken. De opdracht (BIJLAGE V) vraagt erom; dit document laat ze buiten beschouwing (Afbakening).
 
-16 / 111--- Page 17 ---
-
-**Volt Engineers**
-www.voltengineers.org
-
-*Think big, start small,
-accelerate fast !*
-
 - **Arbeidsmarkt en onderwijs:** wat het knooppunt en de maakindustrie vragen van werknemers en studenten.
 - **AI als middel:** AI is de invalshoek die Volt kiest. De nota moet laten zien dat vergroening, verdienvermogen en weerbaarheid het doel zijn.
 - **Controle vóór publicatie:** een deel van de bronnen van de maakbaarheidstoets is alleen via zoekresultaten gezien, en marktposities zijn vaak claims van bedrijven. Die lopen we na.
 
 Met deze doorrekening sluit dit document af. Het is input voor de fractie; haar reactie wordt het startpunt van de initiatiefnota “Toekomstbestendige industrie en groene economie (door middel van AI)”.
 
-17 / 111--- Page 18 ---
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-accelerate fast !
-
-# BIJLAGE I
-
-# Kansenmatrix AI voor EU en Nederland
+## BIJLAGE I — Kansenmatrix AI voor EU en Nederland
 
 Waar liggen kansen in de AI-keten voor de acht sectoren van de nota?
 
 FEITEN — wat nu is, met bron
 
-18 / 111--- Page 19 ---
-
-**Volt Engineers**  
-www.voltengineers.org
-
-*Think big, start small,  
-accelerate fast !*
-
-## Kansenmatrix AI voor EU en Nederland
+### Kansenmatrix AI voor EU en Nederland
 
 ### Waar liggen kansen in de AI-keten voor de acht sectoren van de nota? (v1.0)
 
@@ -653,17 +608,7 @@ De matrix zet het aanbod van AI (wie levert wat) tegen de vraag (welke sectoren 
 |  **—** | Geen aparte kans in deze cel (niet nodig, niet realistisch, of al meegenomen in een andere laag).  |
 |  **G / I / S** | Bewijnniveau (volledige matrix): G = gemeten (statistiek, jaarverslag) · I = indicatie (marktaandelen, bedrijfsopgave) · S = inschatting (onderbouwd oordeel).  |
 
-19 / 111--- Page 20 ---
-
-**Volt Engineers**
-www.voltengineers.org
-
-*Think big, start small,
-accelerate fast !*
-
-# HOOFDTEKST
-
-# A1. Conclusies en kansen
+### A1. Conclusies en kansen
 
 Acht conclusies, gerangschikt van sterkste kans naar belangrijkste afhankelijkheid. Tussen haakjes de betrokken cellen (laag × sector).
 
@@ -675,29 +620,9 @@ Acht conclusies, gerangschikt van sterkste kans naar belangrijkste afhankelijkhe
 6. **Talent: er gaat een venster open.** Europa levert hoogwaardig onderzoek (19,5% van de citaties) maar houdt slechts 60% van zijn toptalent. De instroom van AI-talent in de VS daalde 80% in een jaar. Gerichte werving is nu haalbaar. (L5×S2)
 7. **Bij cloud en basismodellen is de afhankelijkheid structureel.** Amerikaanse hyperscalers hebben ca. 70% van de Europese cloudmarkt; de VS maakte 59 toonaangevende modellen tegen ca. 2 in Europa. De frontier-race winnen is niet realistisch (“nee zeggen”). Wel: soevereine capaciteit voor gevoelige toepassingen (defensie, zorg, chip-IP) via inkoop onder de Cloud and AI Development Act. In Nederland remmen netcongestie en de bouwstop in Amsterdam de groei; de AI-fabriek Groningen is klein (ca. 1.800 GPU’s, vol in bedrijf 2028). (L2×S2, L3×S2)
 
-20 / 111--- Page 21 ---
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-
-accelerate fast !
-
 8. Waar Europa niet moet forceren: batterijcellen, robotarmen en AI-chips. CATL heeft 39,2% van de batterijmarkt en Northvolt is failliet; Europese robotmerken zijn grotendeels in buitenlandse handen; AI-chips en geheugen komen uit de VS, Taiwan en Korea. Hier is samenwerking met Japan, Korea en Taiwan de route. (L4×S7, L4×S1, L1×S2)
 
-21 / 111--- Page 22 ---
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-
-accelerate fast !
-
-# A2. Ingedikte matrix
+### A2. Ingedikte matrix
 
 Kleur = dominante huidige leverancier aan de Europese sector. Symbool = kans voor EU/NL. Details per cel in Bijlage 1 en 2.
 
@@ -713,14 +638,6 @@ VS China EU/NL Partners Overig ★ kans EU/NL zelf ♦ kans met partner – geen
 
 Zo lees je het: veel blauw in de bovenste lagen (cloud, modellen) toont de Amerikaanse dominantie; geel in hardware (S6) en toepassingen toont waar Europa al sterk is. Sterren in blauwe cellen zijn kansen om afhankelijkheid te verminderen; sterren in gele cellen zijn kansen om een bestaande positie uit te bouwen.
 
-22 / 111--- Page 23 ---
-
-**Volt Engineers**
-www.voltengineers.org
-
-*Think big, start small,
-accelerate fast !*
-
 A3. Kader: niet-gelijkgezinde landen
 
 Rusland, Iran en Noord-Korea spelen geen rol als leverancier van AI aan Europese sectoren en staan daarom niet als kleur in de matrix. Wel zijn ze relevant als risico:
@@ -730,21 +647,11 @@ Rusland, Iran en Noord-Korea spelen geen rol als leverancier van AI aan Europese
 - **China als afhankelijkheid.** China levert ca. 99% van het primaire gallium (grondstof voor chips) en gebruikt exportbeperkingen als drukmiddel; de opschorting van het verbod richting de VS loopt af op 27-11-2026. De Nexperia-crisis (2025) liet zien hoe snel Chinese tegenmaatregelen de Europese industrie raken. USGS – gallium 2025 · Mining Weekly – opschorting exportverbod · Rijksoverheid – Wet beschikbaarheid goederen
 - **“Nee durven zeggen”.** De EU verbiedt sinds 2025 onaanvaardbare AI-toepassingen (AI Act); Nederland beperkt de export van EUV- en geavanceerde DUV-machines naar China. Zolang de afhankelijkheid van grondstoffen en eenvoudige chips blijft, maakt nee zeggen Europa ook kwetsbaar. EU – AI Act · Rijksoverheid – exportcontrole chipmachines
 
-23 / 111--- Page 24 ---
+### Bijlagen
 
-Volt Engineers
+### Bijlage 1. Volledige matrix
 
-www.voltengineers.org
-
-Think big, start small,
-
-accelerate fast !
-
-# Bijlagen
-
-# Bijlage 1. Volledige matrix
-
-# 1a. Waarom deze indeling in landen
+### 1a. Waarom deze indeling in landen
 
 - VS en China zijn de twee Al-grootmachten: ze leveren het overgrote deel van de toonaangevende modellen en investeringen en+zijn in vrijwel elke laag actief.
 - EU en Nederland zijn het onderwerp van denota; Nederland worden apart zichtaar gemaakt.
@@ -758,42 +665,17 @@ accelerate fast !
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  1. Hardware | LEIDEND Nvidia ca. 80% Al-chips; AMD; Applied Materials, Lam, KLA | STERK Huawei Ascend (28% eigen markt), SMIC 5,4% foundry | STERK Infineon #1 autochips (12,8%); ST; Zeiss; geen Al-chips/HBM | LEIDEND ASML enige EUV-leverancier; ASM >55% ALD; NXP | BEPERKT Arm-architectuur (eigendom SoftBank) | LEIDEND ca. 90% fotoresist; Tokyo Electron | LEIDEND HBM: SK Hynix 50%, Samsung 33% | LEIDEND TSMC 72,5% foundry; maakt vrijwel alle Al-chips | BEPERKT Maleisië/Filipijnen assemblage; India eerste fabs  |
 
-24 / 111--- Page 25 ---
-
-**Volt Engineers**  
-www.voltengineers.org
-
-*Think big, start small,  
-accelerate fast !*
-
 |  AI-Ketenlaag | VS | China | EU | NL | VK | Japan | Zuid-Korea | Taiwan | Overig  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  **2. Rekenkrachten cloud** | **LEIDEND** AWS 28%, Microsoft 20%, Google 15% wereldwijd; 54% hyperscale-capaciteit | **STERK** Alibaba 34%, Huawei 17% thuismarkt; nr. 1 TOP500 | **BEPERKT** Eigen cloud 15% van EU-markt; sterk in supercomputers (JUPITER, LUMI); 19 AI-fabrieken | **BEPERKT** Datahub ca. 1,5 GW, maar netcongestie; AI-fabriek Groningen ca. 1.800 GPU’s (2028); Nebius | **STERK** Isambard-AI | **STERK** ABCI 3.0, Fugaku | **STERK** 260.000 GPU’s aangekondigd | **BEPERKT** NCHC, Foxconn-datacenter | **STERK** Golfstaten: VAE 5 GW, Saudi-Arabië 3 GW (plannen)  |
 |  **3. Modellen** | **LEIDEND** 59 notable modellen (2025): OpenAI, Anthropic, Google, Meta | **STERK** 35 modellen; Qwen meest gedownload open model | **BEPERKT** ca. 2 modellen: Mistral, DeepL, Black Forest Labs; ECMWF AIFS | **BEPERKT** GPT-NL; ASML 11% in Mistral | **STERK** Google DeepMind, Isomorphic Labs | **BEPERKT** Sakana AI, NTT | **BEPERKT** LG EXAONE, Naver | **AFWEZIG** – | **STERK** Canada: Cohere (incl. Aleph Alpha); VAE: Falcon  |
 |  **4. Toepassingen en integratie** | **LEIDEND** Microsoft, Salesforce, Palantir, Deere, Synopsys/Cadence, GE HealthCare | **LEIDEND** Robots (59% installaties), CATL 39,2% batterijen | **STERK** Siemens, SAP, Bosch, Siemens Healthineers, Schneider, Helsing | **STERK** Niches: Philips, Lely, kassen, Bollegraaf, ASML-software | **STERK** BAE, Greyparrot, Faculty | **STERK** Fanuc, Yaskawa, Panasonic | **STERK** LG ES, Samsung SDI; robotgebruik | **STERK** TSMC fab-AI; Foxconn | **STERK** Noorwegen: Tomra; India: TCS, Infosys  |
 
-25 / 111--- Page 26 ---
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-accelerate fast !
-
 |  AI-Ketenlaag | VS | China | EU | NL | VK | Japan | Zuid-Korea | Taiwan | Overig  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  **5. Data en vaardigheden** | **LEIDEND** 46 van top-100 AI-papers; 220.520 AI-auteurs; netto talentinstroom daalt | **LEIDEND** 74% AI-patenten; 57% toptalent studeerde in China | **STERK** 11% publicaties, 19,5% citaties; 60% talentbehoud; dataruimtes, Data Act, EHDS | **STERK** 77,6 AI-auteurs per 100.000 inw. (DE 58); ICAI, Health-RI, WUR | **STERK** DeepMind, Oxford, Cambridge; 34.370 AI-auteurs | **BEPERKT** RIKEN; Ouranos-dataruimte | **STERK** Meeste AI-patenten per hoofd; 77% talentbehoud | **BEPERKT** Procesdata en chip-ingenieurs (TSMC) | **BEPERKT** India: 7,6% publicaties, grootste talentuitstroom  |
 
 Bronnen per laag: L1: Silicon Analysts · TrendForce foundry Q2-2026 · ASML jaarverslag 2025 · Counterpoint HBM · Asia Times (fotoresist) · Automotive World (Infineon) L2: Synergy – cloud Q2-2026 · Synergy – Europese cloud 15% · Canalys – China cloud · TOP500 juni 2026 · Dutch IT Channel – datacenters NL · Dutch IT Channel – AI-fabriek Groningen · Korea Herald – 260.000 GPU’s · The National – HUMAIN L3: Stanford AI Index 2026 – hfst. 1 · Naumann-stichting – Chinese modellen in EU · TechCrunch – Cohere/Aleph Alpha · ECMWF – AIFS L4: TNW/IFR – robots 2025 · electrive – SNE Research batterijen · TrendForce – EDA-marktaandelen · Lely – jaarcijfers 2025 · Businesswire – Bollegraaf/Greyparrot · MedTech Dive – FDA AI-apparaten L5: Stanford AI Index 2026 – hfst. 1 · Carnegie – AI-talent · EU – dataruimtes · EU – EHDS
-
-26 / 111--- Page 27 ---
-
-**Volt Engineers**
-www.voltengineers.org
-
-*Think big, start small,
-accelerate fast !*
 
 1c. Volledige matrix: ketenlaag × sector
 
@@ -804,28 +686,11 @@ Per cel: belangrijkste leveranciers (eerste = dominant), vraag van de Europese s
 |  **1. Hardware** Chips, geheugen, chipmachines en -materialen, sensoren | **VS Nvidia** **EU NXP-Infineon-ST JP Renesas** Vraag: midden ★ I | **VS Nvidia** **TW TSMC** **KR SK Hynix** Vraag: hoog ◆ I | **EU Infineon-ST-NXP** **VS Nvidia** Vraag: laag – S | **VS Nvidia** **EU NXP-ST TW TSMC** Vraag: midden – S | **EU Infineon (SiC/GaN)** **EU ST-NXP VS Nvidia** Vraag: midden ★ S | **NL ASML** **TW TSMC** **VS AMAT-Lam-KLA** Vraag: hoog ★ G | **EU Infineon-NXP** **VS TI-ADI CN lokaal** Vraag: midden ★ S  |
 |  **2. Rekenkracht en cloud** Datacenters, cloud, supercomputers, AI-fabrieken | **VS Microsoft Azure** **VS AWS DE Telekom AI Cloud** Vraag: hoog ★ I | **VS AWS** **VS Microsoft VS Google** Vraag: hoog – G | **VS Microsoft-AWS FR OVHcloud** Vraag: laag – S | **VS AWS-Microsoft** **EU EuroHPC DK Gefion** Vraag: hoog ★ I | **VS Microsoft-Google** **EU EuroHPC/ECMWF** Vraag: midden – S | **EU eigen clusters** **VS AWS-Azure (EDA)** **VS Nvidia cuLitho** Vraag: hoog ★ S | **VS AWS-Microsoft** **EU EuroHPC** Vraag: midden – S  |
 
-27 / 111--- Page 28 ---
-
-# Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-accelerate fast !
-
 |  AI-Ketenlaag \ Sector | S1. Hoogwaardige maakindustrie | S2. Digitale technologie | S3. Circulaire productie | S4. Bio-Tech | S5. Voedsel- en klimaattechnologie | S6. Halfgeleiders | S7. Batterijen- en energieposisies  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  3. Modellen Basis-, sector- en open-sourcemodellen | VS Microsoft/OpenAI DE Siemens CN Qwen-DeepSeek Vraag: midden ★ I | VS Anthropic-OpenAI-Google FR Mistral CN Qwen (open) Vraag: hoog ★ I | NO Tomra UK Greyparrot VS AMP Vraag: laag – S | VS/UK DeepMind-Isomorphic VS Recursion CN Insilico Vraag: hoog ♦ I | EU ECMWF AIFS VS/UK DeepMind GenCast VS NVIDIA Earth-2 Vraag: hoog ★ G | VS Synopsys VS Cadence DE Siemens EDA Vraag: midden ★ I | VS Microsoft VS/UK DeepMind GNoME CN CATL Vraag: midden – I  |
 |  4. Toepassingen en integratie Sectorsoftware, machines en robots met AI, integratie | CN robotmakers-KUKA (Midea) JP Fanuc-Yaskawa DE Siemens-Bosch Vraag: hoog ★ G | VS Microsoft-Salesforce-ServiceNow DE SAP IN TCS-Infosys Vraag: hoog ★ I | NO Tomra NL Bollegraaf UK Greyparrot Vraag: midden ★ I | DE Siemens Healthineers NL Philips VS GE HealthCare Vraag: hoog ★ G | VS John Deere NL Lely-Priva-Source.ag FR/DE Schneider-Siemens Vraag: hoog ★ G | VS Synopsys-Cadence VS NVIDIA cuLitho NL ASML (Brion) Vraag: hoog ★ I | CN CATL KR LG Energy Solution DE Twaice Vraag: hoog ♦ G  |
 |  5. Data en vaardigheden Sectordata, dataruimtes, onderzoek, talent | DE Catena-X-Manufacturing-X DE/FR Fraunhofer-INRIA NL TU/e-TU Delft Vraag: hoog ★ I | VS universiteiten-big tech EU ELLIS-Max Planck-INRIA UK DeepMind Vraag: hoog ★ G | EU Catena-X-Gaia-X NL TNO Vraag: midden – S | EU EHDS NL Health-RI UK Biobank Vraag: hoog ★ G | NL Wageningen UR EU landbouw- en energiedata VS John Deere (machinedata) Vraag: midden ★ S | TW TSMC NL ASML-TU’s BE imec Vraag: hoog ★ S | CN CATL EU Catena-X JP Ouranos Vraag: midden ♦ I  |
-
-28 / 111--- Page 29 ---
-
-Volt Engineers
-www.voltengineers.org
-
-Think big, start small,
-accelerate fast !
 
 Bijlage 2. Onderbouwing aanbod
 
@@ -852,14 +717,6 @@ Het eerdere onderzoek beschreef acht AI-technologieën (methoden). Die zijn were
 - Geen Europese chipproductie onder 12 nm; ESMC Dresden start in 2027. Het Chips Act-doel van 20% marktaandeel is buiten bereik: de Europese Rekenkamer verwacht 11,7% in 2030.
 - Realistische eigen kans: edge-AI in embedded chips (NXP, Infineon, STMicro).
 
-29 / 111--- Page 30 ---
-
-**Volt Engineers**  
-www.voltengineers.org
-
-*Think big, start small,  
-accelerate fast !*
-
 - China bouwt snel eigen capaciteit (Huawei 28% van de eigen AI-chipmarkt); het Chinese aandeel in ASML-verkopen daalt van 41% (2024) naar ca. 20% (2026, verwachting).
 
 |  Sector | Kans | Motivering | Bron  |
@@ -871,14 +728,6 @@ accelerate fast !*
 |  **S5. Voedsel- en klimaattechnologie** Vraag: midden · S | ★ | Infineon en STMicro zijn sterk in vermogenselektronica voor netten en omvormers. AI aan de rand van het net bouwt voort op die positie. | Automotive World (Infineon)  |
 |  **S6. Halfgeleiders** Vraag: hoog · G | ★ | ASML is de enige leverancier van EUV-machines (omzet 2025 €32,7 mrd); ASM International heeft >55% van de ALD-markt (opgave bedrijf). Elke geavanceerde AI-chip is daarvan afhankelijk. ESMC Dresden (TSMC 70%) produceert vanaf 2027 tot 12 nm. | ASML jaarverslag 2025 ASM International Q4-2025 Evertiq – Chips Act 2.0  |
 |  **S7. Batterijen en energieopslag** Vraag: midden · S | ★ | Batterijmanagement- en vermogenschips zijn een Europese kracht, verbonden met de auto-industrie. | Automotive World (Infineon)  |
-
-30 / 111--- Page 31 ---
-
-**Volt Engineers**
-www.voltengineers.org
-
-*Think big, start small,
-accelerate fast !*
 
 |  Sector | Kans | Motivering | Bron  |
 | --- | --- | --- | --- |
@@ -897,14 +746,6 @@ accelerate fast !*
 |  **S2. Digitale technologie** Vraag: hoog · G | – | Amerikaanse hyperscalers hebben ca. 70% van de Europese cloudmarkt, Europese aanbieders ca. 15%. Concurreren op de brede markt is niet realistisch; de hefboom is overheidsinkoop via de Cloud and AI Development Act (zie defensie en zorg). | Synergy – Europese cloud 15% Taylor Wessing – CADA  |
 |  **S3. Circulaire productie** Vraag: laag · S | – | Standaardcloud volstaat; weinig zware AI-training. | *inschatting*  |
 
-31 / 111--- Page 32 ---
-
-**Volt Engineers**
-www.voltengineers.org
-
-*Think big, start small,
-accelerate fast !*
-
 |  Sector | Kans | Motivering | Bron  |
 | --- | --- | --- | --- |
 |  **S4. Bio-Tech** Vraag: hoog · I | ★ | Eiwit- en genoommodellen vragen supercomputerkracht. Het Deense Gefion (fonds bouwt AI-supercomputer, Novo Nordisk is klant) is een model dat de AI-fabrieken kunnen herhalen. Gezondheidsdata vragen soevereine verwerking. | NVIDIA – Gefion EuroHPC – AI-fabrieken  |
@@ -913,20 +754,12 @@ accelerate fast !*
 |  **S7. Batterijen en energieopslag** Vraag: midden · S | – | Materiaalsimulatie kan op bestaande AI-fabrieken; het knelpunt is toegang voor bedrijven, niet capaciteit. | EuroHPC – AI-fabrieken  |
 |  **S8. Defensie-technologie** Vraag: hoog · I | ★ | Defensie heeft geclassificeerde rekenkracht nodig die niet onder buitenlands recht valt. Nu winnen Amerikaanse aanbieders, zelfs bij de NAVO. Kans: Europese soevereine cloud op het hoogste CADA-niveau en gebundelde inkoop. | The Register – NAVO/Google cloud Taylor Wessing – CADA  |
 
-### 2.3 Laag 3. Modellen
+#### 2.3 Laag 3. Modellen
 
 - VS 59, China 35, Europa ca. 2 toonaangevende modellen (2025).
 - Chinese open modellen worden de standaard voor ontwikkelaars (58% van het EU-tokenverkeer op OpenRouter), maar in bedrijfsenquêtes nog klein (Duitsland: 2% DeepSeek).
 - Europese sterktes zijn niches: weer (ECMWF), industrie (Siemens), defensie (Helsing–Mistral), chipmachines (ASML–Mistral).
 - Aleph Alpha gaat op in het Canadese Cohere; Mistral is de enige brede Europese modelbouwer.
-
-32 / 111--- Page 33 ---
-
-**Volt Engineers**  
-www.voltengineers.org
-
-*Think big, start small,  
-accelerate fast !*
 
 |  Sector | Kans | Motivering | Bron  |
 | --- | --- | --- | --- |
@@ -937,14 +770,6 @@ accelerate fast !*
 |  **S5. Voedsel- en klimaattechnologie** Vraag: hoog · G | ★ | Het Europese ECMWF draait sinds 2025 het eerste operationele, open AI-weermodel. Europa leidt hier al. Kans: uitbouwen naar sectormodellen voor energie en gewassen. | ECMWF – AIFS Next Platform – NVIDIA Earth-2  |
 |  **S6. Halfgeleiders** Vraag: midden · I | ★ | AI in chipontwerpsoftware is Amerikaans. Uniek is het partnerschap ASML–Mistral (2025): een Europese chipmachinebouwer met een Europese modelbouwer. | ASML – partnerschap Mistral Tom’s Hardware – AI in chipontwerp  |
 |  **S7. Batterijen en energieopslag** Vraag: midden · I | – | AI-materiaalmodellen versnellen het zoeken naar nieuwe elektrolyten. Na het faillissement van Northvolt is de Europese celindustrie te klein om hier een eigen positie op te bouwen; onderzoek kan via EuroHPC. | Microsoft – AI en materiaalonderzoek DeepMind – GNoME  |
-
-33 / 111--- Page 34 ---
-
-**Volt Engineers**
-www.voltengineers.org
-
-*Think big, start small,
-accelerate fast !*
 
 |  Sector | Kans | Motivering | Bron  |
 | --- | --- | --- | --- |
@@ -963,14 +788,6 @@ accelerate fast !*
 |  **S2. Digitale technologie** Vraag: hoog · I | ★ | SAP is de enige Europese bedrijfssoftwarereus met een grote installatiebasis; AI inbouwen in bestaande software is haalbaarder dan een nieuw platform. | CX Today – SAP AI  |
 |  **S3. Circulaire productie** Vraag: midden · I | ★ | EU-regels maken de markt: batterijpaspoort verplicht vanaf 18-2-2027, producentenverantwoordelijkheid. Bollegraaf heeft naar eigen zeggen ca. 50% van de wereldmarkt voor recyclinginstallaties; Circularise (Delft) bouwt productpaspoorten. | Businesswire – Bollegraaf/Greyparrot RVO – batterijpaspoort  |
 
-34 / 111--- Page 35 ---
-
-**Volt Engineers**
-www.voltengineers.org
-
-*Think big, start small,
-accelerate fast !*
-
 |  Sector | Kans | Motivering | Bron  |
 | --- | --- | --- | --- |
 |  **S4. Bio-Tech** Vraag: hoog · G | ★ | Europa heeft met Siemens Healthineers en Philips twee van de drie grote spelers in medische beeldvorming. De FDA gaf in 2025 een record van 331 toelatingen voor AI-apparaten. | MedTech Dive – FDA AI-apparaten  |
@@ -979,20 +796,12 @@ accelerate fast !*
 |  **S7. Batterijen en energieopslag** Vraag: hoog · G | ◆ | CATL heeft 39,2% van de wereldmarkt voor EV-batterijen; Northvolt ging in 2025 failliet. Celproductie alleen via partners (Korea, Japan); wel een kleine Europese kans in beheersoftware voor opslag (Twaice). | electrive – SNE Research batterijen electrive – Twaice  |
 |  **S8. Defensie-technologie** Vraag: hoog · I | ★ | Europese defensie-AI groeit het snelst (Helsing $18 mrd, juli 2026; Quantum Systems >€3 mrd). Toch kochten de NAVO (Palantir) en Nederland (Anduril) Amerikaans. Inkoopbeleid is de hefboom. | NCIA – NAVO Maven Smart System Defense News – Helsing Defensie – AI-fabriek  |
 
-## 2.5 Laag 5. Data en vaardigheden
+#### 2.5 Laag 5. Data en vaardigheden
 
 - Europa: 11% van de AI-publicaties, 19,5% van de citaties, maar 3% van de patenten en 60% talentbehoud (VS 89%).
 - China heeft 74% van de AI-patenten; 57% van het mondiale toptalent studeerde in China.
 - Nederland: 77,6 AI-onderzoekers per 100.000 inwoners (Duitsland 58).
 - Data is de Europese troef: Data Act, gezondheidsdataruimte, Catena-X (1.069 deelnemers), straks een defensiedataruimte.
-
-35 / 111--- Page 36 ---
-
-**Volt Engineers**  
-www.voltengineers.org
-
-*Think big, start small,  
-accelerate fast !*
 
 |  Sector | Kans | Motivering | Bron  |
 | --- | --- | --- | --- |
@@ -1005,19 +814,11 @@ accelerate fast !*
 |  **S7. Batterijen en energieopslag** Vraag: midden · I | ◆ | Traceerbaarheid is verplicht onder de Batterijverordening. Catena-X is gekoppeld aan het Japanse Ouranos; productieknowhow ligt in Azië. | IPA – Ouranos/Catena-X  |
 |  **S8. Defensie-technologie** Vraag: hoog · I | ★ | Operationele en sensordata moeten soeverein blijven. De Data Union Strategy (nov 2025) stelt een Europese defensiedataruimte voor, gecoördineerd door het Europees Defensieagentschap. | EU – Data Union Strategy  |
 
-36 / 111--- Page 37 ---
-
-**Volt Engineers**
-www.voltengineers.org
-
-*Think big, start small,
-accelerate fast !*
-
-# Bijlage 3. Onderbouwing gebruik
+### Bijlage 3. Onderbouwing gebruik
 
 Ingekorte versie van het eerdere onderzoek “Mondiaal AI-gebruik”, aangevuld met het gebruik per sector.
 
-# 3.1 Wat is “AI-gebruik”?
+#### 3.1 Wat is “AI-gebruik”?
 
 - **Bedrijfsadoptie:** aandeel bedrijven dat minstens één AI-toepassing gebruikt (Eurostat, CBS, US Census, OECD). Uitkomst 10–40%.
 - **Persoonsgebruik:** aandeel mensen dat een (generatieve) AI-tool gebruikte (Eurostat, CBS, CNNIC, Microsoft). Uitkomst 30–60%.
@@ -1025,7 +826,7 @@ Ingekorte versie van het eerdere onderzoek “Mondiaal AI-gebruik”, aangevuld 
 
 *Vuistregel: vergelijk bedrijven alleen met Eurostat/OECD-cijfers en burgers alleen binnen één bron.*
 
-# 3.2 Hoe Nederland en de EU zich meten
+#### 3.2 Hoe Nederland en de EU zich meten
 
 |   | Bedrijven met AI (10+) | Burgers: generatieve AI | Bron  |
 | --- | --- | --- | --- |
@@ -1037,15 +838,9 @@ Ingekorte versie van het eerdere onderzoek “Mondiaal AI-gebruik”, aangevuld 
 
 **Conclusie:** Nederland gebruikt AI meer dan gemiddeld in de EU en minstens zo veel als de VS. Het knelpunt voor Europa is niet het gebruik, maar het aanbod.
 
-37 / 111--- Page 38 ---
-
-**Volt Engineers**  
 www.voltengeineers.org
 
-*Think big, start small,  
-accelerate fast !*
-
-### 3.3 Vraag per sector
+#### 3.3 Vraag per sector
 
 Aandeel ondernemingen (10+ werkzame personen) dat AI gebruikt, 2025, naar bedrijfstak (NACE). Dit onderbouwt de “vraag” in de matrix. Indeling: hoog ≥ ca. 30%, midden 20–30%, laag < ca. 17% (EU-niveau).
 
@@ -1062,16 +857,7 @@ Aandeel ondernemingen (10+ werkzame personen) dat AI gebruikt, 2025, naar bedrij
 
 Bron: Eurostat isoc_eb_ain2 (API) · Eurostat databrowser isoc_eb_ain2 · CBS – ICT-gebruik bedrijven 2025 · EDA – defensie-uitgaven 2024 · Europese Commissie – EDF 57 projecten
 
-38 / 111--- Page 39 ---
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-accelerate fast !
-
-# Bijlage 4. Bronnen
+### Bijlage 4. Bronnen
 
 Alle gebruikte bronnen met klikbare links. Bedrijfsopgaven zijn in de tekst als zodanig gemarkeerd.
 
@@ -1100,14 +886,6 @@ Defensie - AI-fabriek
 - Deutsche Telekom Industrial AI Cloud
 Dutch IT Channel - AI-fabriek Groningen
 Dutch IT Channel - datacenters NL
-
-39 / 111--- Page 40 ---
-
-**Volt Engineers**
-www.voltengineers.org
-
-*Think big, start small,
-accelerate fast !*
 
 - ECMWF – AIFS
 - EDA – defensie-uitgaven 2024
@@ -1138,15 +916,6 @@ accelerate fast !*
 - John Deere – See & Spray
 - Korea Herald – 260.000 GPU’s
 
-40 / 111--- Page 41 ---
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-accelerate fast !
-
 - KSE Institute – onderdelen in Russische wapens
 - Lely – jaarcijfers 2025
 - Maastricht Univ. – Health-RI
@@ -1176,14 +945,6 @@ accelerate fast !
 - Stanford AI Index 2026 – hfst. 1
 - Steptoe – 19e sanctiepakket
 
-41 / 111--- Page 42 ---
-
-**Volt Engineers**
-www.voltengineers.org
-
-*Think big, start small,
-accelerate fast !*
-
 - Synergy – cloud Q2-2026
 - Synergy – Europese cloud 15%
 - Synergy – hyperscale
@@ -1209,31 +970,13 @@ accelerate fast !*
 - Xinhua – CNNIC 57e rapport
 - Yole
 
-42 / 111--- Page 43 ---
-
-**Volt Engineers**
-www.voltengineers.org
-
-*Think big, start small,
-accelerate fast !*
-
-## BIJLAGE II
-
-### Mondiaal AI-gebruik
+## BIJLAGE II — Mondiaal AI-gebruik
 
 Hoe meten de EU en Nederland zich met de VS, China en andere landen?
 
 FEITEN — wat nu is, met bron
 
-43 / 111--- Page 44 ---
-
-**Volt Engineers**
-www.voltengineers.org
-
-*Think big, start small,*
-*accelerate fast !*
-
-## Mondiaal AI-gebruik
+### Mondiaal AI-gebruik
 
 Hoe meten de EU en Nederland zich met de VS, China en andere landen?
 
@@ -1256,20 +999,11 @@ De term wordt in drie heel verschillende betekenissen gebruikt. Wie cijfers verg
 |  **Bedrijfsadoptie** | Aandeel bedrijven dat minstens één AI-toepassing gebruikt. Eén toepassing of één afdeling is genoeg. | Eurostat, CBS, US Census (BTOS), ONS, StatCan, OECD | 10–40% van alle bedrijven  |
 |  **Persoonsgebruik** | Aandeel personen dat een AI-tool (meestal generatieve AI) heeft gebruikt in een periode. | Eurostat personen, CBS, CNNIC, Pew, Microsoft | 30–60% van de bevolking  |
 
-44 / 111--- Page 45 ---
-
-# Volt Engineers
-
-www.voltengineers.org
-
-*Think big, start small,  
-accelerate fast !*
-
 |  Soort meting | Wat wordt geteld | Voorbeelden | Typische uitkomst  |
 | --- | --- | --- | --- |
 |  **Gebruik door werkenden of managers** | Aandeel werkenden dat AI voor het werk gebruikt, of managers die zeggen dat hun organisatie AI gebruikt. | Gallup, KPMG, McKinsey, BCG, IBM | 50–98%  |
 
-## Definities van de belangrijkste bronnen
+### Definities van de belangrijkste bronnen
 
 |  Bron | Definitie van AI-gebruik | Populatie | Periode | Type  |
 | --- | --- | --- | --- | --- |
@@ -1279,15 +1013,6 @@ accelerate fast !*
 |  OECD | Zelfde lijstmethode als Eurostat. Voor landen zonder recente meting (VS, Japan, Korea, Canada, Australië) een modelschatting (nowcast). | Bedrijven 10+ | Jaarlijks | Officieel / model  |
 |  ONS (VK) | Welke AI-technologieën het bedrijf “currently uses”, uit een lijst. | Alle bedrijven, zonder financiële en publieke sector | Huidig | Officieel (in ontwikkeling)  |
 
-45 / 111--- Page 46 ---
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-accelerate fast !
-
 |  Bron | Definitie van AI-gebruik | Populatie | Periode | Type  |
 | --- | --- | --- | --- | --- |
 |  Eurostat (personen) | Gebruik van generatieve-AI-tools: tools die nieuwe inhoud maken (tekst, beeld, code, video) op basis van een prompt. Privé, werk of onderwijs. | Personen 16–74 | Afgelopen 3 maanden | Officieel  |
@@ -1295,9 +1020,9 @@ accelerate fast !
 |  Microsoft | Aandeel van de bevolking op werkende leeftijd dat een generatief-AI-product gebruikte, geschat uit Windows/Edge-telemetrie en opgeschaald. | 15–64 jaar | Per kwartaal/halfjaar | Commercieel, model  |
 |  McKinsey | “Regular AI use in at least one business function”, volgens één respondent per organisatie. | Online panel, ca. 2.000 managers; veel grote bedrijven; gewogen naar bbp | Jaarlijks | Commercieel  |
 
-# 2. AI-gebruik door bedrijven
+### 2. AI-gebruik door bedrijven
 
-# 2.1 De best vergelijkbare cijfers (Eurostat/OECD-methode)
+#### 2.1 De best vergelijkbare cijfers (Eurostat/OECD-methode)
 
 Deze cijfers gebruiken dezelfde methode: bedrijven met 10 of meer werkzame personen, gevraagd naar een lijst AI-technologieën. Voor landen buiten Europa zijn het vaak modelschattingen. Nederland is geel gemarkeerd.
 
@@ -1309,15 +1034,6 @@ Deze cijfers gebruiken dezelfde methode: bedrijven met 10 of meer werkzame perso
 |  Zweden | 35,0% | 2025 | Gemeten | Eurostat  |
 |  België | 34,5% | 2025 | Gemeten | Eurostat  |
 |  Zuid-Korea | 33,5% (14,9–52,1) | 2025 | OECD-nowcast | OECD DEO 2026  |
-
-46 / 111--- Page 47 ---
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-accelerate fast !
 
 |  Land | Bedrijven met AI (10+) | Jaar | Status | Bron  |
 | --- | --- | --- | --- | --- |
@@ -1338,7 +1054,7 @@ accelerate fast !
 
 Let op: de nowcasts voor niet-EU-landen zijn modelschattingen met brede marges (Korea ±19 procentpunt). Het VK-cijfer (ONS) gebruikt een eigen lijst en een recentere peildatum. Eurostat markeert de Nederlandse waarde voor 2025 als trendbreuk; een waarschijnlijke oorzaak is de nieuwe achtste technologie (beeld/video/audio-generatie), maar Eurostat bevestigt dat niet.
 
-# 2.2 Ontwikkeling in de tijd: EU en Nederland
+#### 2.2 Ontwikkeling in de tijd: EU en Nederland
 
 |  Bedrijven 10+ met AI | 2021 | 2023 | 2024 | 2025  |
 | --- | --- | --- | --- | --- |
@@ -1354,15 +1070,7 @@ Grootte maakt veel uit. In de EU gebruikt 17% van de kleine bedrijven (10–49) 
 
 Bron: Eurostat – AI in enterprises · CBS – AI vaakst voor marketing/verkoop (dec 2025)
 
-47 / 111--- Page 48 ---
-
-**Volt Engineers**
-www.voltengineers.org
-
-*Think big, start small,
-accelerate fast !*
-
-## 2.3 Nationale statistiek buiten de EU
+#### 2.3 Nationale statistiek buiten de EU
 
 Deze cijfers zijn officieel, maar elk land meet anders. Ze zijn bruikbaar voor trends binnen een land, en slechts beperkt voor vergelijking met Eurostat.
 
@@ -1376,7 +1084,7 @@ Deze cijfers zijn officieel, maar elk land meet anders. Ze zijn bruikbaar voor t
 |  **Singapore** | mkb 23,4%; grote bedrijven 70,4% (2025) | IMDA Digital Economy Report. | IMDA Singapore (via TechNode)  |
 |  **Japan** | geen officiële bedrijfsmeting gevonden | Zie §2.5 voor een webpanel van het ministerie (MIC). | MIC Japan – Witboek 2026  |
 
-## 2.4 China: geen vergelijkbare meting
+#### 2.4 China: geen vergelijkbare meting
 
 Het Chinese statistiekbureau (NBS) publiceert geen AI-gebruiksgraad voor bedrijven die te vergelijken is met Eurostat of de OECD. Wat er wel is:
 
@@ -1384,20 +1092,11 @@ Het Chinese statistiekbureau (NBS) publiceert geen AI-gebruiksgraad voor bedrijv
 - IBM (2023, alleen bedrijven met 1.000+ werknemers): 50% van de Chinese bedrijven heeft AI actief ingezet, tegen 37% in het VK, 26% in Frankrijk en 42% wereldwijd. IBM Global AI Adoption Index 2023
 - Japans ministerie MIC (webpanel van werknemers, 2025): generatieve AI voor werk in hun bedrijf: China 98,1%, Duitsland 91,6%, VS 90,9%, Japan 86,4%. MIC Japan – Witboek 2026
 
-48 / 111--- Page 49 ---
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-accelerate fast !
-
 - Beleidsdoel AI+-actieplan (augustus 2025): “penetratiegraad” van slimme apparaten en AI-agents boven 70% in 2027 en boven 90% in 2030. Dit is een doel, geen meting, en het is niet duidelijk of het over bedrijven of burgers gaat. AI+-actieplan Staatsraad (CSET-vertaling)
 
 Conclusie: grote Chinese bedrijven gebruiken AI minstens zo breed als grote Westerse bedrijven, en de overheid stuurt hard op verbreding. Hoe het mkb in China ervoor staat, is onbekend.
 
-# 2.5 Commerciële enquêtes: hoog, maar niet representatief
+#### 2.5 Commerciële enquêtes: hoog, maar niet representatief
 
 Deze cijfers worden veel geciteerd, maar komen uit online panels van managers bij vooral grote bedrijven. Eén gebruiker of één afdeling volstaat al voor een “ja”.
 
@@ -1411,7 +1110,7 @@ Waarom deze cijfers zo hoog zijn: grote bedrijven gebruiken AI twee tot drie kee
 
 Bron: Stanford AI Index 2026 – Economy3. AI-gebruik door burgers en werkenden
 
-# 3.1 Europa: Nederland in de kopgroep
+#### 3.1 Europa: Nederland in de kopgroep
 
 |  Land | Gebruikte generatieve AI (16–74, afgelopen 3 mnd, 2025) | Waarvan voor werk  |
 | --- | --- | --- |
@@ -1425,15 +1124,6 @@ Bron: Stanford AI Index 2026 – Economy3. AI-gebruik door burgers en werkenden
 |  Duitsland | 32,3% | –  |
 |  Italië | 19,9% | –  |
 
-49 / 111--- Page 50 ---
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-accelerate fast !
-
 |  Land | Gebruikte generatieve AI (16–74, afgelopen 3 mnd, 2025) | Waarvan voor werk  |
 | --- | --- | --- |
 |  Roemenië | 17,8% | –  |
@@ -1444,7 +1134,7 @@ Nederland staat op plaats 6 in de EU. Opvallend is het werkgebruik: in Nederland
 
 Bron: CBS – AI in de samenleving (feb 2026)
 
-# 3.2 Wereldwijde vergelijking
+#### 3.2 Wereldwijde vergelijking
 
 Er is geen officiële bron die Europa, de VS en China op dezelfde manier meet. De tabel zet de belangrijkste bronnen naast elkaar; vergelijk vooral binnen een kolom.
 
@@ -1467,22 +1157,13 @@ Hoe lees je dit?
 
 - Microsoft meet het gedrag op Windows en Edge en schaalt dat op. Het is de enige bron die bijna alle landen op één manier meet, maar het onderschat landen waar AI vooral op de telefoon en in eigen apps wordt gebruikt, zoals China. Microsoft kondigde in september 2026 zelf een methodewijziging aan die China hoger zal laten uitkomen. Microsoft blog – AI diffusion 2026 (sep 2026)
 
-50 / 111--- Page 51 ---
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-accelerate fast !
-
 - CNNIC (Chinese staat) telde 515 mln gebruikers in Juni 2025, 602 mln in december 2025 en ruim 700 mln medio 2026. ChatGPT is in China geblokkeerd; Chinezen gebruiken Doubao (382 mln maandgebruikers), Qwen en DeepSeek. CNNIC - genAI-rapport 2025 · QuestMobile via 36Kr
 - Amerikaanse enquêtes liggen hoger dan Microsoft: Pew meet \(49\%\) die "ooit" een chatbot gebruikte en \(24\%\) dagelijks; Gallup meet dat \(50\%\) van de werkenden AI minstens eenaar keer peraar gebruikt, \(13\%\) dagelijks. Pew Research 2026 - Americans and AI - Gallup Workforce Study Q1 2026
 - KPMG ondvraagt werknamers via online panels. In China en India zijn dat vooral stedelijkke, hoogopgeleide mensen; vandaar \(93 - 97\%\). KPMG/Univ. Melbourne - NL-snapshot 2025
 
 Conclusie: Nederland ligt bij burgers duidelijk boven het EU-gemiddelde en, volgens de enige uniforme bron (Microsoft), ook boven de VS. Amerikaanse enquêtes geven de VS echter cijfers in dezelfde orde als Nederland. China lijkt met de eigen telling (43% eind 2025, ruim 50% medio 2026, hele bevolking) op een vergelijkbaar niveau te zitten en groeit het snelst.
 
-# 4. Waarom de cijfers zo ver uiteenlopen
+### 4. Waarom de cijfers zo ver uiteenlopen
 
 Dezelfde vraag ("gebruikt de VS meer AI dan Europa?") levert, afhankelijk van de bron, 5%, 20%, 34% of 90% op. De belangrijkste oorzaken:
 
@@ -1497,16 +1178,7 @@ Dezelfde vraag ("gebruikt de VS meer AI dan Europa?") levert, afhankelijk van de
 
 Vuistregel voor de nota: vergelijk bedrijven alleen met Eurostat/OECD-cijfers en burgers alleen binnen één bron. Vermeld altijd de definitie en de bron. Gebruik commerciële cijfers (McKinsey 88%, KPMG, IBM) hooguit als illustratie, nooit voor een landenrangorde.
 
-51 / 111--- Page 52 ---
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-accelerate fast !
-
-## 5. Wat betekent dit voor Nederland en de EU?
+### 5. Wat betekent dit voor Nederland en de EU?
 
 |   | Nederland | EU-27 | VS | China  |
 | --- | --- | --- | --- | --- |
@@ -1520,7 +1192,7 @@ accelerate fast !
 - Het mkb blijft achter. Grote bedrijven gebruiken AI drie keer zo vaak als kleine, in alle landen. Voor beleid is dat relevanter dan de landenrangorde.
 - China is een blinde vlek. Bij burgers groeit China het snelst en lijkt het Europa in te halen; voor bedrijven ontbreekt een betrouwbare meting. Uitspraken als “China ligt ver voor” of “China ligt achter” zijn met de huidige data niet te onderbouwen.
 
-## 6. Wat ontbreekt
+### 6. Wat ontbreekt
 
 - Geen officiële, geharmoniseerde meting voor de VS, China en Japan die vergelijkbaar is met Eurostat. Voor de VS en Japan alleen OECD-modelschattingen met brede marges.
 - China: geen representatieve bedrijfsmeting; bij CNNIC zijn vraagstelling, frequentiedrempel en noemer niet gepubliceerd. Het cijfer voor 2026 is een schatting.
@@ -1530,17 +1202,9 @@ accelerate fast !
 
 Bron: GenAI Adoption Tracker (Bick, Blandin, Deming) · NBER WP 32966
 
-52 / 111--- Page 53 ---
+### Bronnen
 
-**Volt Engineers**
-www.voltengineers.org
-
-*Think big, start small,
-accelerate fast !*
-
-# Bronnen
-
-# Officiële statistiek
+### Officiële statistiek
 
 - Eurostat – AI in enterprises
 - Eurostat API isoc_eb_ai
@@ -1563,7 +1227,7 @@ accelerate fast !*
 - Xinhua over 57e CNNIC-rapport
 - People’s Daily over CNNIC 2026
 
-# Wetenschappelijk en centrale banken
+### Wetenschappelijk en centrale banken
 
 - St. Louis Fed – How you ask matters (jun 2026)
 - GenAI Adoption Tracker (Bick, Blandin, Deming)
@@ -1573,7 +1237,7 @@ accelerate fast !*
 - Pew Research 2026 – Americans and AI
 - Reuters Institute – Generative AI and News 2026
 
-# Commercieel en zelfgerapporteerd
+### Commercieel en zelfgerapporteerd
 
 - Microsoft AI Diffusion Report H2 2025
 - Our World in Data – Microsoft-schatting per land
@@ -1584,14 +1248,6 @@ accelerate fast !*
 - IBM Global AI Adoption Index 2023
 - MIC Japan – Witboek 2026
 
-53 / 111--- Page 54 ---
-
-**Volt Engineers**
-www.voltengineers.org
-
-*Think big, start small,
-accelerate fast !*
-
 - IDC via China AI Report (CIW)
 - AI+-actieplan Staatsraad (CSET-vertaling)
 - Gallup Workforce Study Q1 2026
@@ -1599,27 +1255,9 @@ accelerate fast !*
 - QuestMobile via 36Kr
 - TechCrunch – ChatGPT 900 mln
 
-54 / 111--- Page 55 ---
-
-**Volt Engineers**
-www.voltengineers.org
-
-*Think big, start small,
-accelerate fast !*
-
-### **BIJLAGE III**
-
-#### **Verhouding tot staand beleid**
+## BIJLAGE III — Verhouding tot staand beleid
 
 **FEITEN** — wat nu is, met bron
-
-55 / 111--- Page 56 ---
-
-**Volt Engineers**  
-www.voltengineers.org
-
-*Think big, start small,  
-accelerate fast !*
 
 ### Verhouding tot staand beleid
 
@@ -1661,64 +1299,34 @@ Deze bijlage vergelijkt dit document met het AI-beleid dat na het vooronderzoek 
 |  Inkoop | Inkoopstrategie (#34) | Gezamenlijke inkoop, launching customer | Europese inkoop, CADA  |
 |  Data | Rijksdienst als databroker (#32) | Dataruimtes koppelen aan de AI-fabriek | Data koppelen aan Europese rekenkracht  |
 
-56 / 111--- Page 57 ---
-
-**Volt Engineers**
-www.voltengineers.org
-
-*Think big, start small,
-accelerate fast !*
-
 |  Onderwerp | Deltaplan | Kabinetsvisie | Dit document  |
 | --- | --- | --- | --- |
 |  Keuzes | 52 aanbevelingen ("verlanglijst", volgens Invest-NL) | Zes domeinen | Expliciet: wel doen, niet forceren  |
 
-### III.4 Bronnen
+#### III.4 Bronnen
 
 - Nationaal AI Deltaplan (aiplan.nl)
 - Kamerbrief "Kabinetsvisie op Artificial Intelligence – kiezen voor AI voor iedereen", 6 november 2026, DGED-DE / 107464302 (Open Overheid)
 - Oproep van de Autoriteit Persoonsgegevens tot een deltaplan voor AI (Binnenlands Bestuur)
 - Kritiek van Invest-NL op het Deltaplan (MT/Sprout)
 
-57 / 111--- Page 58 ---
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-
-accelerate fast !
-
-# BIJLAGE IV
-
-# Doorrekening en maakbaarheid knooppunt
+## BIJLAGE IV — Doorrekening en maakbaarheid knooppunt
 
 Rekenmodel, invoer en maakbaarheidstoets
 
 DOORREKENING — of het uit te werken is, en onder welke voorwaarden
 
-58 / 111--- Page 59 ---
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-
-accelerate fast !
-
-# Doorrekening en maakbaarheid knooppunt
+### Doorrekening en maakbaarheid knooppunt
 
 Deze bijlage hoort bij paragraaf 15. Ze geeft de werkwijze, de uitkomsten, de belangrijkste invoer en de maakbaarheidstoets. Het rekenmodel zelf is de Excel-bijlage "Rekenmodel knooppunt".
 
-# IV.1 Werkwijze
+#### IV.1 Werkwijze
 
 Het model vergelijkt elk knooppunt met dezelfde installaties los van elkaar: een datacenter op het net zonder warmtebenutting, warmte uit gasketels en water uit ontzilting met netstroom. Het rekent per winter- en zomerhalfjaar, met prijzen van 2030. Investeringen die in knooppunt en referentie gelijk zijn (het datacenter zelf, de ontziltingsinstallatie, de distributie in de wijk) laat het weg. Investeringen worden omgerekend naar jaarlasten.
 
 Elke invoerwaarde heeft een laag, midden en hoog en een status: bron, afgeleid, claim leverancier of aanname. In het basisscenario staat alles op midden. In het gunstige scenario staat elke grootheid op de waarde die het knooppunt het meest helpt, in het ongunstige op de waarde die het meest schaadt; dat zijn uitersten. In de Excel-bijlage kies je het scenario op het blad Invoer (cel C2) en kun je per grootheid een eigen waarde invullen (kolom H). De varianten pas je aan op het blad Varianten.
 
-# IV.2 Varianten
+#### IV.2 Varianten
 
 |  Variant | Inhoud  |
 | --- | --- |
@@ -1727,7 +1335,7 @@ Elke invoerwaarde heeft een laag, midden en hoog en een status: bron, afgeleid, 
 |  V3 | Gigafabriek, zonder SMR. Datacenter van 150 MW IT; restwarmte naar 50.000 woningen en 200 ha kas, met seizoensopslag; 5 mln m³ water met netstroom.  |
 |  V4 | Gigafabriek met SMR. Als V3, plus twee Thorizon-modules die het datacenter van stroom voorzien, de warmtepiek opvangen en ontzilten met restwarmte.  |
 
-# IV.3 Uitkomsten (basisscenario)
+#### IV.3 Uitkomsten (basisscenario)
 
 |  Uitkomst | Eenheid | V1 | V2 | V3 | V4  |
 | --- | --- | --- | --- | --- | --- |
@@ -1737,14 +1345,6 @@ Elke invoerwaarde heeft een laag, midden en hoog en een status: bron, afgeleid, 
 |  Aandeel warmtevraag gedekt zonder gas | % | 61 | 100 | 85 | 100  |
 |  Netcapaciteit die vrijkomt | MW | 0,4 | 2 | 29 | 129  |
 |  Stroom aan het net geleverd | GWh/jaar | - | 671 | - | 453  |
-
-59 / 111--- Page 60 ---
-
-**Volt Engineers**
-www.voltengineers.org
-
-*Think big, start small,
-accelerate fast !*
 
 #### IV.4 Bandbreedte: gunstig en ongunstig
 
@@ -1779,14 +1379,6 @@ Planning: Thorizon mikt op een eerste commerciële reactor in 2034; het kabinet 
 - **Omvang van de gigafabriek en het verschuifbare deel van de last:** bepalen hoeveel warmte en netruimte er vrijkomt.
 - **Weinig invloed:** waterparameters, seizoensverschil in de stroomprijs, levensduur van leidingen. Water is klein in de energiebalans.
 
-60 / 111--- Page 61 ---
-
-**Volt Engineers**  
-www.voltengineers.org
-
-*Think big, start small,  
-accelerate fast !*
-
 #### IV.7 Vereenvoudigingen
 
 Het model rekent in ordes van grootte. Het laat de kapitaalkosten van gasketels in de referentie weg. Het rekent met halfjaren, niet met uren; pieken vangt de gasketel op. Kassen verwarmen nu vooral met gas-WKK, die ook stroom en CO₂ voor bemesting levert; dat zit niet in de referentie. De SMR levert pas tussen 2034 en na 2040; het model rekent met prijzen van 2030. Een model per uur hoort bij de uitwerking in de nota.
@@ -1817,19 +1409,11 @@ De grootheden die de uitkomst het meest bepalen. De volledige invoer (40 groothe
 |  Investering netverzwaring | M€/MW | 0,3 | 0,7 | 1,5 | Aanname | Ecorys voor TenneT (2024)  |
 |  Maatschappelijke discontovoet (0–35 jaar) | % | 2,2 | 2,8 | 4,2 | Bron | Kabinetsreactie Werkgroep discontovoet, kst-29352-12  |
 
-61 / 111--- Page 62 ---
-
-**Volt Engineers**  
-www.voltengineers.org
-
-*Think big, start small,  
-accelerate fast !*
-
 |  Grootheid | Eenheid | Laag | Midden | Hoog | Status | Bron  |
 | --- | --- | --- | --- | --- | --- | --- |
 |  CO_{2}-factor elektriciteit 2030 (extra of verdrongen kWh) | g/kWh | 110 | 300 | 370 | Bron | PBL, Klimaat- en Energieverkenning 2026 (laag: gemiddelde mix; midden: marginaal; hoog: gascentrale)  |
 
-## IV.9 Maakbaarheidstoets
+#### IV.9 Maakbaarheidstoets
 
 Per onderdeel van het knooppunt: wie het maakt in Nederland en de EU, hoe rijp het is, hoe sterk Europa staat, waar de afhankelijkheden zitten en wat AI, Physical AI of edge-chips toevoegen. Groen = nu leverbaar uit de EU, geel = de EU kan het leren leveren, rood = afhankelijk van buiten de EU.
 
@@ -1841,14 +1425,6 @@ Per onderdeel van het knooppunt: wie het maakt in Nederland en de EU, hoe rijp h
 |  Seizoensopslag | NL: IF Technology, KWR, Deltares, TNO (WKO/HTO). DK: PlanEnergi, Aalborg CSP (putopslag) | WKO volwassen; HTO pilot (alleen Middenmeer); putopslag commercieel in DK | NL sterk in WKO, zwak in HTO-uitvoering; DK sterk in putopslag | Ondergrond en vergunningen | Vraagvoorspelling en laadsturing; geen geverifieerd voorbeeld | **Leren leveren** | Binnenlands Bestuur, hogetermperatuuropslag (2023) - Solarthermalworld, putopslag in Europa (nov 2025)  |
 |  Warmtenet-componenten | Logstor (DK), isoplus (AT), Alfa Laval (SE), Danfoss (DK); NL: Thermaflex | Commercieel, volwassen | EU sterk: leidingen voor WarmtelinQ komen uit Oostenrijk | Geen specifieke gevonden | Danfoss Leanheat: 5–20% besparing (deels claim bedrijf) | **Nu leverbaar** | Irish Times, Kingspan koopt Logstor (2021) - Advantage Austria, WarmtelinQ met isoplus (2022)  |
 |  Ontzilting | Veolia/SIDEM (FR), Acciona (ES); NL: Hatenboer-Water (klein) | Omgekeerde osmose volwassen; MED op datacentervarmte: nog geen installatie | Systeembouw EU sterk; membranen zwak (één EU-fabriek gevonden) | Membranen uit VS, Japan, Korea; energieterugwinning VS | Voorspelling membraanvervuiling; geen geverifieerd voorbeeld | **Afhankelijk (membranen)** | EU Blue Economy Observatory, ontzilling - LANXESS, verkoop membraanbedrijf aan SUEZ (2021) - SIDEM (Veolia), geschiedenis  |
-
-62 / 111--- Page 63 ---
-
-**Volt Engineers**  
-www.voltengineers.org
-
-*Think big, start small,  
-accelerate fast !*
 
 |  Onderdeel | Makers NL/EU | Rijpheid | Positie NL/EU | Afhankelijkheid | Rol AI / edge-chips | Oordeel | Bronnen  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1864,77 +1440,40 @@ accelerate fast !*
 
 - **De zenuwen en spieren van het knooppunt zijn Europees:** vermogenschips, besturing, edge-microcontrollers, warmtenetten, grote warmtepompen, vloeistofkoeling. Nederland kan meeleveren met NXP, Bronswerk, Thermaflex, Asperitas, Priva, Sympower en ExRobotics.
 
-63 / 111--- Page 64 ---
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-
-accelerate fast !
-
 - Het neue zit in de integratie. Een digitale tweeling en Al-sturing van een heel knooppunt bestaan nog Niet; alleen deelpilots (datacenter Sines, warmtenet Groningen, datacenterflexibilititeit in de VS). Dat is een first-of-a-kind-opgave voor de Europese automatiseringsbedrijven en Nederlandse systeemhuizen.
 - De afhankelijkheden zijnbekend en grotendeelsdezelfde als in de kansenmatrix (BIJLAGE I): GPU's en geavanceerde chipproductie, SiC en gallium, omvormers, membranen. De restwarmteketen kan zonder.
 - De SMR is het traagste en meest onzekere onderdeel. Het knooppunt werkt ook zonder (V3); de SMR is een uitbreiding voor de jaren 2035 tot 2045.
 
-# IV.11 Controlepunten
+#### IV.11 Controlepunten
 
 - Een deel van de bronnen van de maakbaarheidstoets is alleen via zoekresultaten gezien, en marktposities zijn vaak claims van bedrijven. Die lopen we na voor gebruik in een Kamerstuk.
 Groningen sloot kernenergie in 2024 per motie van Provinciale Staten uit; V2 en V4 vragen dus een andere locatie dan de Al-fabriek in Groningen.
 
-64 / 111--- Page 65 ---
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-accelerate fast !
-
-# BIJLAGE V
-
-# Opdracht initiatiefnota
+## BIJLAGE V — Opdracht initiatiefnota
 
 Toekomstbestendige industrie en groene economie
 
 KEUZE — wat de fractie of VE heeft gekozen
 
-65 / 111--- Page 66 ---
-
-**Volt Engineers**  
-www.voltengineers.org
-
-*Think big, start small,  
-accelerate fast !*
-
-## OPDRACHT INITIATIEFNOTA
+### OPDRACHT INITIATIEFNOTA
 
 ### Toekomstbestendige industrie en groene economie
 
 > Welke groene, toekomstbestendige economie en industrie wil Nederland de komende tien tot vijftien jaar behouden, ontwikkelen of afbouwen? En welke keuzes en maatregelen zijn daarvoor nodig?
 
-#### Aanleiding
+### Aanleiding
 
 Nederland staat voor fundamentele keuzes over de industrie van de toekomst. De wereld verandert snel: geopolitieke spanningen nemen toe, internationale afhankelijkheden worden zichtbaarder en ruimte, energie, grondstoffen en arbeidskrachten zijn schaars. Daardoor kunnen we niet langer alles tegelijk doen. De vraag is niet óf Nederland keuzes moet maken, maar welke industrie we de komende tien tot vijftien jaar willen behouden, ontwikkelen of afbouwen om economisch sterk, strategisch weerbaar en duurzaam te blijven.
 
 Deze initiatiefnota neemt daarin nadrukkelijk positie. Niet door alleen te kijken naar welke industrie verdwijnt, maar vooral naar welke industrie daarvoor in de plaats komt. Welke strategische productiecapaciteit willen we behouden? Waar liggen de grootste kansen voor innovatieve maakindustrie en nieuwe technologie? En welke politieke keuzes zijn nodig om Nederland én Europa minder afhankelijk en toekomstbestendig te maken? De initiatiefnota geeft daarop een heldere visie en doet concrete voorstellen voor een nieuw industriebeleid.
 
-#### Doel en centrale vraag
+### Doel en centrale vraag
 
 De initiatiefnota geeft een politiek antwoord op de vraag welke groene, toekomstbestendige industrie Nederland wil behouden en opbouwen, en welke keuzes en maatregelen het kabinet daarvoor moet nemen. Vertrek daarbij vanuit de vraag welke kant het Europese industriebeleid op beweegt en hoe Nederland daarin een koplopersrol kan pakken. De nota hoeft geen Europees industrieplan te worden, maar plaatst de Nederlandse keuzes wel in die context.
 
-#### Wat de nota bevat
+### Wat de nota bevat
 
 **Kernsamenvatting:** een korte samenvatting van het probleem, de politieke keuze van Volt, de gewenste industrie van de toekomst en de belangrijkste voorstellen. De kernboodschap is helder, compact en overtuigend.
-
-66 / 111--- Page 67 ---
-
-**Volt Engineers**  
-www.voltengineers.org
-
-*Think big, start small,  
-accelerate fast !*
 
 **Probleemanalyse:** beschrijf waarom een koerswijziging noodzakelijk is. Besteed aandacht aan de schaarste aan ruimte, energie, netcapaciteit en grondstoffen, de positie van de energie-intensieve industrie, de kansen en belemmeringen voor innovatieve maakbedrijven, start-ups, scale-ups en het MKB en de gevolgen van niets doen voor het toekomstige verdienvermogen, onze strategische positie en de klimaatdoelen. Neem ook een kritische blik op bestaande maatwerkafspraken met energie-intensieve bedrijven: zijn deze effectief ingericht en dragen ze bij aan de gewenste transitie? Gebruik bestaande analyses als onderbouwing, maar trek daaruit een eigen politieke conclusie.
 
@@ -1944,17 +1483,9 @@ accelerate fast !*
 
 **Europese dimensie:** de verhouding tussen nationale keuzes en Europese samenwerking. Aandacht voor strategische autonomie, het verminderen van afhankelijkheden van landen buiten Europa, samenwerking rond strategische technologieën, Europese financieringsinstrumenten en de interne markt. Ook succesvolle voorbeelden uit andere Europese landen die als inspiratie kunnen dienen, krijgen een plaats.
 
-## Richting
+### Richting
 
 - Duidelijkheid over welke onderdelen van de huidige (energie-intensieve) industrie Nederland wil behouden, welke kunnen verduurzamen en welke minder goed passen
-
-67 / 111--- Page 68 ---
-
-**Volt Engineers**
-www.voltengineers.org
-
-*Think big, start small,
-accelerate fast !*
 
 bij de economie van de toekomst. De begrippen *energie-intensieve industrie* en *maakindustrie* worden daarbij concreet uitgewerkt.
 
@@ -1975,55 +1506,18 @@ In de probleemanalyse, de politieke keuzes en de concrete voorstellen komen deze
 
 ### Vorm en communicatie
 
-68 / 111--- Page 69 ---
-
-**Volt Engineers**
-www.voltengineers.org
-
-*Think big, start small,
-accelerate fast !*
-
 - Doelgroep: Kamerleden en journalisten. Een deel van de voorstellen moet concreet en voorstelbaar zijn voor mensen buiten Den Haag. Zij moeten zich een beeld kunnen vormen van de gevolgen, zonder dat ieder voorstel technisch volledig is uitgewerkt.
 - Omvang: houd de nota compact. Een compacte nota heeft meer kans om politiek en maatschappelijk te landen.
 - Communicatie: voor de vertaalslag naar een breed publiek kan het communicatieteam ondersteunen.
 - Titels, taalgebruik, opmaak etc, kunnen we gaandeweg aanpassen en afstemmen op actualiteiten.
 
-69 / 111--- Page 70 ---
-
-**Volt Engineers**
-www.voltengineers.org
-
-*Think big, start small,
-accelerate fast !*
-
-## **BIJLAGE VI**
-
-### **Volt en de industrie**
+## BIJLAGE VI — Volt en de industrie
 
 Een aanzet tot de formulering van industriepolitiek voor Volt-Europa en Volt-Nederland
 
 Door Volt Engineers
-
-3 juni 2026
 
 **FEITEN** — wat nu is, met bron
-
-70 / 111--- Page 71 ---
-
-**Volt Engineers**
-
-www.voltengineers.org
-
-*Think big, start small,  
-accelerate fast !*
-
-## Volt en de industrie
-
-Een aanzet tot de formulering van industriepolitiek voor Volt-Europa en Volt-Nederland
-
-Door Volt Engineers
-
-**3 juni 2026**
 
 ### Staand beleid
 
@@ -2043,15 +1537,6 @@ In bovenstaand kader geven we in dit document een aanzet de toekomstige rol en i
 
 Hoe maken we onze keuzes? In de paragrafen Constatering en Analyse overzien we het systeem van de industrie en analyseren we de sectoren er binnen op de “groene” criteria CO₂-uitstoot en
 
-71 / 111--- Page 72 ---
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-accelerate fast !
-
 energiegebruik. Welke bestaande technologieën zijn nu in gebruik en welke nieuwe zijn er te verwachten? Ook kijken we naar de winstgevendheid (Economic Renaissance! – zijnde een van de 5+1 uit een verder verleden toen Volt nog piepjong was) en zoals genoemd betrekken we ook het mondiale/Europese krachtenveld. De conclusies die we in die paragraaf Conclusie trekken zijn de onderbouwing voor wat we op deze pagina alvast tonen, de uitkomst van ons werk, namelijk de toekomstvisie voor de Europese en Nederlandse industrie:
 
 Een welvarend en autonoom Europa dat met voornamelijk eigen CO₂-vrije energie en grondstoffen op eigen bodem d.m.v. duurzame productieprocessen duurzame producten en diensten ontwerpt, maakt, verantwoord gebruikt en recycleert. Deze nieuwe economie is versneld te bereiken door industriepolitiek te bedrijven middels
@@ -2060,7 +1545,7 @@ Een welvarend en autonoom Europa dat met voornamelijk eigen CO₂-vrije energie 
 - uitfaseren verruilende energia-intensieve subsectoren met een te groot ruimtebeslag
 - subsectoren in de maakindustrie met toekomstperspectief ontwikkelen tot wereldkampioenen
 
-# Constatering
+### Constatering
 
 Om in deze onzekere tijden onze Europese “way of life” te beschermen en duurzaam uit te bouwen, moeten de EU-lidstaten hard werken aan onze gemeenschappelijke welvarende toekomst. Er zijn wat dat aangaat reeds tal van Europese maatregelen van kracht of in aantocht, denk aan de CRMA⁶ en de IAA⁷.
 
@@ -2080,15 +1565,6 @@ We staan hier i.d.d. niet dagelijks bij stil, alles is zo vanzelfsprekend. Het w
 
 ⁷ Industrial Accellerator Act
 
-72 / 111--- Page 73 ---
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-accelerate fast !
-
 Maar de realiteit is: Zonder gezonde economie, geen Volt-beleid, geen Volt.
 
 Wat betreft de industrie, gesmeerd met de haarlemmerolie geld, is dit het systeem van de mondiale welvaart scheppende waardeketen, de supply-chain:
@@ -2103,7 +1579,7 @@ Kijkend naar de ontwikkelingen in deze en vorige eeuw is met grote waarschijnlij
 
 [Extracted image: /home/user/tool-results/ocr/e03191ad-fbed-5460-ae10-f3de29385500/images/073-002-img-3.jpeg]
 
-# Analyse
+### Analyse
 
 Om te komen tot een weloverwogen en behapbaar beleid hanteren we een stapsgewijs afpellen van de ui, op basis van een aantal criteria/vragen:
 
@@ -2117,21 +1593,12 @@ a. In de waardeketen, maakt het kleine Volt kans, dan wel geen kans, op beïnvlo
 
 ¹¹ Re-shoring: het terughalen van aan andere landen uitbestede industriële activiteit. Near-shoring: het uitbesteden van industriële activiteit naar geografisch nabije landen
 
-73 / 111--- Page 74 ---
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-accelerate fast !
-
 b. Na filter a, welke industrielle activiteiten in de EU bieden duurzame en economische kansen?
 c. Na filter b, welke industrielle activiteiten in Nederland bieden duurzame en economische kansen?
 
 Here we go:
 
-# Criterium a. Grote krachten in en eigen dynamiek van de waardeketen
+### Criterium a. Grote krachten in en eigen dynamiek van de waardeketen
 
 Omdat energie-extractie en aanvoer met hun eigen dynamiek onderhevig zijn aan dermate grote “autonome” mondiale geopolitieke en economische krachten, zal Volts aandacht vergeefs zijn. Dit geldt met name voor zowel fossiele energiedragers als hernieuwbare opwekking. De wereld zal z’n gang gaan, met of zonder Volt. Voor grondstoffen is de redenering eender.
 
@@ -2150,14 +1617,6 @@ Onze analyse verengt zich derhalve als volgt:
 ¹² Basismaterialen
 ¹³ Dit impliceert dat we links laten liggen thema’s zoals: Tata; het proberen te behouden voor Nederland van multinationals; het oprichten van een nationale waterstofinfrastructuur; ...
 
-74 / 111--- Page 75 ---
-
-**Volt Engineers**
-www.voltengineers.org
-
-*Think big, start small,
-accelerate fast !*
-
 De basismaterialen, de productie waarvan we dus buiten beschouwing laten, worden ook wel halffabricaten genoemd. Zij zijn de input voor het *secundaire* segment, de “maakindustrie”.
 
 We maken hier wat Volt betreft de grote sprong van de gehele industrie naar focus op de kleinere scope van de maakindustrie. Derhalve:
@@ -2168,7 +1627,7 @@ Antwoord: wij denken zeker, wanneer we ons richten op de maakindustrie¹⁴.
 
 We gaan onderzoeken:
 
-# Criterium b. De EU maakindustrie, kansen?
+### Criterium b. De EU maakindustrie, kansen?
 
 Om cijfermatig te onderzoeken gaan we een stapje terug omhoog en beschouwen we eerst de gehele economie volgmens de breed geaccepteerde NACE¹⁵ sectorindeling. We kijken daarbij naar de wereld als geheel en vervolgens de EU afzonderlijk. We doen dat op basis van statistisch onderzoek¹⁶ naar 4 indicatoren:
 
@@ -2185,15 +1644,6 @@ De eerste twee zijn een maat voor de belasting op de planeet, het tweede paar ge
 
 ¹⁶ Bronnen: https://ec.europa.eu/eurostat/web/structural-business-statistics, https://ec.europa.eu/eurostat/web/agriculture/data/economic-accounts-for-agriculture, https://ec.europa.eu/eurostat/databrowser/view/sbs_ovw_act/default/table, https://www.iea.org/data-and-statistics, https://ec.europa.eu/eurostat/databrowser/view/nama_10_a64/default/table, https://ec.europa.eu/eurostat/databrowser/view/aact_eaa01/default/table, https://www.iea.org/topics/industry, https://www.iea.org/data-and-statistics/data-product/world-energy-balances, https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_c/default/table, https://ec.europa.eu/eurostat/databrowser/view/sbs_sc_ovw/default/table, https://stat.unido.org, https://databank.worldbank.org/source/world-development-indicators, https://ec.europa.eu/eurostat/web/energy/data/database, https://ec.europa.eu/eurostat/web/national-accounts, https://www.ons.gov.uk/economy/grossvalueaddedgva,
 
-75 / 111--- Page 76 ---
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-accelerate fast !
-
 Eerst beschouwen de gehele wereld. De grafiek toont voor 2022-2023 per sector op de linker verticale as de 2 intensiteit indicatoren en op de rechter as de 2 economische:
 
 [Extracted image: /home/user/tool-results/ocr/e03191ad-fbed-5460-ae10-f3de29385500/images/076-001-img-6.jpeg]
@@ -2201,15 +1651,6 @@ Eerst beschouwen de gehele wereld. De grafiek toont voor 2022-2023 per sector op
 Hieronder idem, echter voor meer definitie op de linker as, onder weglating van de intensiteit indicatoren voor Electricity, Gas & Water Supply en Transport & Storage:
 
 [Extracted image: /home/user/tool-results/ocr/e03191ad-fbed-5460-ae10-f3de29385500/images/076-002-img-7.jpeg]
-
-76 / 111--- Page 77 ---
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-accelerate fast !
 
 Nu gereduceerd tot de Europese Unie:
 
@@ -2220,22 +1661,13 @@ indicatoren voor Electricity, Gas & Water Supply en Transport & Storage:
 
 [Extracted image: /home/user/tool-results/ocr/e03191ad-fbed-5460-ae10-f3de29385500/images/077-002-img-9.jpeg]
 
-77 / 111--- Page 78 ---
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-accelerate fast !
-
 Ter voorkoming van misverstand: de twee grafieken voor de wereld zijn identiek en de twee voor de
 EU ook. Alleen zijn voor de leesbaarheid in beide paren in de tweede grafiek “de groot vervuilers”
 Electricity, Gas & Water Supply en Transport & Storage tijdelijk weggelaten. De schalen op de
 verticale assen laten dat zien. In Appendix II zijn de tabellen opgenomen onderliggend aan de
 grafieken.
 
-# Interessante observaties:
+### Interessante observaties:
 
 De grafiekprofielen van de wereld en die van de EU zien er gelijkvormig uit. De economische
 indicatoren Gross Operating Rate en de R&D Rate zijn, los van een in het oog springend verschil hier
@@ -2263,40 +1695,13 @@ wordt tot de maakindustrie gerekend. De markten voor producten uit de maakindust
 consumentenmarkt (B2C) maar zoals gezegd veelal ook toelevering van investeringsgoederen binnen de brede industrie zelf
 (B2B), dus ook aan het primaire segment dat de basismaterialen produceert en energie en grondstoffen levert.
 
-78 / 111--- Page 79 ---
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-accelerate fast !
-
 Voor de wereld:
 
 [Extracted image: /home/user/tool-results/ocr/e03191ad-fbed-5460-ae10-f3de29385500/images/079-001-img-10.jpeg]
 
-79 / 111--- Page 80 ---
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-accelerate fast !
-
 Voor de Europese Unie:
 
 [Extracted image: /home/user/tool-results/ocr/e03191ad-fbed-5460-ae10-f3de29385500/images/080-001-img-11.jpeg]
-
-80 / 111--- Page 81 ---
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-accelerate fast !
 
 Kijken we naar de cijfers van de intensiteit indicatoren energie en uitstoot, dan valt op dat de EU de planeet minder belast dan de wereld (incluis de EU) dat doet. Echter de wereld (incluis de EU) presteert beter op de economische indicatoren. Alhoewel niet nader uitgezocht is het vermoeden plausibel dat de EU marge inlevert doordat het door hogere kosten schoner produceert. Leggen met name de grote producerende landen China en de Verenigde Staten gewicht in de positievere economische schaal?
 
@@ -2344,14 +1749,6 @@ https://www.iea.org/topics/circular-economy
 
 https://www.iea.org/energy-system/industry
 
-81 / 111--- Page 82 ---
-
-**Volt Engineers**
-www.voltengineers.org
-
-*Think big, start small,
-accelerate fast !*
-
 |  👍 | **Logistics / re-shoring** | Supply chain, distribution, on-demand local production  |
 | --- | --- | --- |
 |  ✓ | **Generic relevance** | Tech is product OF this sector but not decarb-related  |
@@ -2370,15 +1767,6 @@ Onze bijdrage in de wereld is o.a. verklaarbaar uit het feit dat ons land een aa
 
 [Extracted image: /home/user/tool-results/ocr/e03191ad-fbed-5460-ae10-f3de29385500/images/082-001-img-12.jpeg]
 
-82 / 111--- Page 83 ---
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-accelerate fast !
-
 Innovatie vindt continu door de hele waardeketen heen plaats, maar studies¹⁹ wijzen uit dat het zwaartepunt van innovatie bij de maakindustrie ligt.
 
 De maakindustrie is overzichtelijk en veelal nationaal gesitueerd, en is daarmee behapbaarder (beïnvloedbaarder) dan de mondiale sectoren energie, grondstoffen en basismaterialen. De clusters zijn een voedingsbodem voor innovatie en vormen een goed aanknopingspunt voor een gerichte aanpak.
@@ -2393,7 +1781,7 @@ c. Welke industriële activiteiten in Nederland bieden duurzame en economische k
 
 Antwoord: een enorme industriële ontwikkelcapaciteit (Appendix IV) en een veelheid aan bestaand beleid en verschenen rapporten ondersteunen potentieel de maakindustrie om een krachtige rol te laten spelen. De keuze welke precieze activiteiten Volt met beleid zou moeten ondersteunen is hiermee nog niet gemaakt. Daarover onderstaand meer.
 
-## Conclusie
+### Conclusie
 
 Gegeven voorgaande hoog-over quick-and-dirty analyse concluderen wij dat en gegeven de huidige krachtige rol van de Europese en zeker ook Nederlandse maakindustrie, gekoppeld aan bestaand beleid en de aanbevelingen uit rapporten, is het realistisch om met gericht Volt industriebeleid
 
@@ -2415,15 +1803,6 @@ Het is van belang dat we als Volt ons realiseren dat e.e.a. zeer complex is, en 
 
 ²² Rapporten: Draghi, Wennink, Volt analyse Wennink
 
-83 / 111--- Page 84 ---
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-accelerate fast !
-
 denken aan wat ons mede Volt-lid Toomas Ilves (voormalig President van Estland) in 2025 op de GA in Frankfurt zei, geparafraseerd: “Het Draghi-rapport is complex, het kost veel tijd en moeite het door te pluizen, te begrijpen en er ook op te acteren, het aller moeilijkst. Het is Volts uitdaging dit te doen”.
 
 We moeten ons dus niet laten ontmoedigen door te denken “hoe moeten we in godesnaam keuzes maken uit de veelheid van informatie in dit document?”.
@@ -2432,7 +1811,7 @@ Wij suggereren in het onderstaande hoe Volt Engineers en de Tweede Kamer fractie
 
 Daarbij zullen we aandacht hebben voor de concurrentiepositie en daar sterk op sturen bij het maken van onze beleidskeuzes. We moeten t.z.t. analyseren, verder dan de bovenstaande 2 algemene economische indicatoren, welke geoptimaliseerde en nieuwe diensten en producten van de industrie internationaal het meest in trek zullen zijn en daarmee de verdiepcapaciteit vergrotend. Denk aan, om maar twee voorbeelden te noemen, kampioenen zoals onze watermanagement en -bescherming van weleer en de Chinese productie van zonnepanelen van het moment.
 
-# Industriepolitiek en visie
+### Industriepolitiek en visie
 
 Wij denken dat de gewenste toegevoegde waarde van de reeds krachtig opgesteld staande maakindustrie langs drie paden kan worden gerealiseerd. Door:
 
@@ -2445,18 +1824,9 @@ c) specifieke maakindustrie subsectoren met toekomstperspectief (in termen van v
 
 De volgende voorbeelden zijn in onze optiek realistisch en zijn het waard verder te onderzoeken op ontwikkelen van geconcretiseerd beleid.
 
-# a) Technische overkoepelende thema’s over de subsectoren heen
+#### a) Technische overkoepelende thema’s over de subsectoren heen
 
 Met focus op minder energieverbruik en minder grondstofgebruik verdienen overwogen te worden:
-
-84 / 111--- Page 85 ---
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-accelerate fast !
 
 |  Thema | Hoe (innovatie, productiviteit) Hierin is een rol voor de maakindustrie weggelegd. | Minder ...  |   |
 | --- | --- | --- | --- |
@@ -2471,31 +1841,22 @@ accelerate fast !
 |  Reductie energieverbruik Opschaling energieterugwinning | Energiebesparingstechnieken | √ |   |
 |  Reductie grondstofgebruik | Optimaliseren materiaalgebruik Nieuwe materialen |  | √  |
 
-85 / 111--- Page 86 ---
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-accelerate fast !
-
-# b) Vervuilende energie-intensieve subsectoren met een te groot ruimtebeslag uitfaseren
+#### b) Vervuilende energie-intensieve subsectoren met een te groot ruimtebeslag uitfaseren
 
 Denk aan fabricage van staal, cement, kunstmest, raffinage van olie, bulkchemie, bulkplastics.
 
-# c) Maakindustrie subsectoren met toekomstperspectief
+#### c) Maakindustrie subsectoren met toekomstperspectief
 
 Denk aan installaties inzetbaar in de sectoren die Wennink benoemt en die opgenomen zijn in het staande beleid van de Nederlandse overheid.
 
-# Wennink
+### Wennink
 
 - Digitalisering & AI — inclusief AI-infrastructuur, quantum, fotonica en het halfgeleider-ecosystem (ASML, NXP, CHIPNL)
 Veiligheid en weerbaarheid (defensie) — Europese satellietcapaciteit, dual-use technologie, NL als OEM in niche-defensieproducten, een Nederlandse DARPA
 - Energie & Klimaattechnologie — cleantech, electrolyzers,kleine modulaire reactoren (SMR's), groene chemie (met opvallend veel nadruk op de chemische sector — >50% van de voorgestelde investeringen)
 - Life Sciences & biotech — Biotech Nexus als nationale coordinator, Scale-Out Fund, gebruik van gezondheidsdata (EHDS), AI in de zorg
 
-# Nederlandse overheid
+### Nederlandse overheid
 
 - Halfgeleiders — voortbouwend op de uneke positie van ASML, NXP en de fotonica-keten; aansluiting bij Project Beethoven
 Biotechnologie - life sciences en health-toepassingen
@@ -2504,7 +1865,7 @@ Biotechnologie - life sciences en health-toepassingen
 Machinebouw - de Nederlandse maakindustrie, hightech systemen
 - Innovatieve chemie — focus op groene/circulaire chemie en specialty chemicals
 
-# Veiligheid en gezondheid Europese infrastructuur
+### Veiligheid en gezondheid Europese infrastructuur
 
 - Onderzee-drones – inspectie en onderhoud van kabels, leidingen en installaties op de zee bodem
 
@@ -2518,16 +1879,7 @@ Een welvarend en autonoom Europa dat met voornamelijk eigen CO₂-vrije energie 
 - uitfaseren verruilende energia-intensieve subsectoren met een te groot ruimtebeslag
 - subsectoren in de maakindustrie met toekomstperspectief ontwikkelen tot wereldkampioenen
 
-86 / 111--- Page 87 ---
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-accelerate fast !
-
-# Next steps?
+### Next steps?
 
 Tot zover hebben we stapsgewijs laten zien hoe we tot een visie en “industriepolitiek” kunnen komen. We hebben daar een visie van afgeleid en gesuggereerd.
 
@@ -2552,15 +1904,7 @@ Een prachtige kroon op dit werk zou zijn een “afgedwongen” spreekbeurt op he
 
 - . -
 
-87 / 111--- Page 88 ---
-
-**Volt Engineers**
-www.voltengineers.org
-
-*Think big, start small,
-accelerate fast !*
-
-## Appendix I
+### Appendix I
 
 Overzicht van de politieke lijn van Volt
 
@@ -2608,16 +1952,7 @@ Specifieke industriële keuzes
   - strategische industrie passend bij de energietoekomst
   - woningbouw
 
-88 / 111--- Page 89 ---
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-accelerate fast !
-
-# Opbouw van nieuwe duurzame industrie
+### Opbouw van nieuwe duurzame industrie
 
 - Ondersteunen van First-of-a-Kind-projecten, zoals:
   - Elektrolysers
@@ -2630,14 +1965,14 @@ accelerate fast !
   - versnelde vergunningprocedures
 - Onderzoek naar instrumenten om afzetzekerheid te creëren voor duurzame producten (bijv. naar voorbeeld van H2Global)
 
-# Innovatie en technologie
+### Innovatie en technologie
 
 - Oprichting van een Europese investeringsbank voor strategische innovaties (cleantech, waterstof, circulaire technologie)
 - Verminderen van complexe regelgeving bij investeringen van de European Investment Bank
 - Delen van technologie die met publiek geld is ontwikkeld met andere EU-landen
 - Oprichting van een Europese kennishub voor duurzame technologie.
 
-# Energie en fossiele industrie
+### Energie en fossiele industrie
 
 - Stoppen met fossiele subsidies
 - Uitfaseren van belastingvoordelen voor grootverbruikers van energie
@@ -2645,7 +1980,7 @@ accelerate fast !
 - Geen nieuwe vergunningen voor olie- en gasboringen
 - Stoppen met verkoop van verbrandingsmotoren in 2030
 
-# Circulaire economie
+### Circulaire economie
 
 - Subsidie voor circulaire productieprocessen via een Stimulering Circulaire Economie (SCE)
 - Verbod op het vernietigen van ongebruikte producten
@@ -2654,27 +1989,18 @@ accelerate fast !
 - Europese definities en labels voor recyclebare materialen
 - Versimpelen van afvalwetgeving zodat afval als grondstof kan worden gebruikt.
 
-# Digitale en technologische infrastructuur
+### Digitale en technologische infrastructuur
 
 - Datacenters onderdeel maken van Europese technologische infrastructuur
 - Verlagen van energie- en watergebruik van digitale infrastructuur
 - Transparantie over energieverbruik en grondstofketens van cloud-infrastructuur
 
-# 2. Volt Europa – Moonshot Programma
+### 2. Volt Europa – Moonshot Programma
 
-# Investeringen in innovatie en industrie
+### Investeringen in innovatie en industrie
 
 - Verdrievoudigen van de financiering voor Horizon Europe
 - Financiering richten op:
-
-89 / 111--- Page 90 ---
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-accelerate fast !
 
 Klimaatinnovatie
 duurzame technologie
@@ -2685,26 +2011,26 @@ microtechnologie en netwerken
 
 - Publiek-private investeringen organiseren op Europese schaal
 
-# Europese industriële strategie
+### Europese industriële strategie
 
 - Ontwikkelen van concurrerende industrielle clusters in Europa
 - Geografische strategie voor industriie gebaseerd op infrastructuur en samenwerking:tussen lidstaten
 - Versnellen van Europese infrastructuurprojecten door het verminderen van nationale veto's
 
-# Europese financiering en kapitaal
+### Europese financiering en kapitaal
 
 - Oprichten van een Europees ventureprogramma voor publiek en privaat risicokapitaal
 - Beheer via het European Investment Fund
 - Verhogen van de EU-begrotting tot 3 biljoen euro over zevenaar voor investeringen in industriie, innovatie en klimaattransitie
 
-# Groene economie
+### Groene economie
 
 - Invoering van \(\mathbf{CO}_{2}\)-heffingen in alle sectoren van de economie
 - Inkomsten gebruiken voor groene investeringen
 Regulering gegen planned obsolescence (geplande veroudering)
 - Bevorderen van circulaire productie en vermindering van materiaalgebruik
 
-# Strategische technologie
+### Strategische technologie
 
 - Uitbreiden van Europese productiecapaciteit voor:
 
@@ -2714,30 +2040,21 @@ Batterijen
 Omvormers
 - onderdelen voor zonne- en windenergie
 
-# Grondstoffenbeleid
+### Grondstoffenbeleid
 
 - Garanderen van toegang tot kritieke grondstoffen
 Uitbreiden van de European Critical Raw Materials Act
 - Invoeren van vergunningen voor export van essentièle grondstoffen
 
-# Klimaattransitie
+### Klimaattransitie
 
 - Versnellen van emissiereductie richting 2030
 Aanvullend pakket klimaatwetgeving gericht op maximale \(\mathrm{CO}_{2}\)-reductie
 - Investeringen in elektrificatie, energia-infrastructuur en groene energia
 
-90 / 111--- Page 91 ---
+### 3. Belangrijkste punten uit recente debatten
 
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-accelerate fast !
-
-# 3. Belangrijkste punten uit recente debatten
-
-# Europese industrie en concurrentie
+### Europese industrie en concurrentie
 
 - Europese industrie staat onder druk door:
   - Amerikaanse importtarieven
@@ -2745,18 +2062,18 @@ accelerate fast !
   - afhankelijkheid van Russisch gas
 - Noodzaak van een sterke en duurzame Europese industrie
 
-# Verduurzaming en industriebeleid
+### Verduurzaming en industriebeleid
 
 - Verduurzaming als voorwaarde voor toekomstbestendige industrie
 - Overheidssteun koppelen aan strenge verduurzamingseisen
 - Waarschuwing dat het loslaten van milieuregels kan leiden tot uitstel van investeringen
 
-# Strategische keuzes voor Nederland
+### Strategische keuzes voor Nederland
 
 - Beperkte ruimte en energie-infrastructuur in Nederland
 - Noodzaak om te bepalen welke industrie in Nederland blijft en welke elders in Europa plaatsvindt
 
-# Nieuwe industriële sectoren
+### Nieuwe industriële sectoren
 
 - Aandacht voor sectoren zoals:
   - Bio-based materialen
@@ -2765,27 +2082,19 @@ accelerate fast !
   - waterstof
   - CO₂-verwijdering
 
-# Energie-infrastructuur
+### Energie-infrastructuur
 
 - Integratie van Europese elektriciteitsnetwerken
 - Investeringen in Europese energie-infrastructuur
 
-# Investeringsklimaat
+### Investeringsklimaat
 
 - Duidelijkheid en langetermijnbeleid voor bedrijven
 - Verminderen van onzekerheid rond klimaat- en industriebeleid
 
-91 / 111--- Page 92 ---
-
 [Extracted image: /home/user/tool-results/ocr/e03191ad-fbed-5460-ae10-f3de29385500/images/092-001-img-13.jpeg]
 
-Volt Engineers
-www.voltengineers.org
-
-Think big, start small,
-accelerate fast !
-
-## Appendix II
+### Appendix II
 
 Energy used, CO₂ emitted, R&D Rate, Gross Operating Rate (profitability) achieved per € goods/services produced/sold
 
@@ -2826,20 +2135,11 @@ The numbers (a) obtained from dependable sources and (b) those calculated from t
 
 ²⁴ NACE https://ec.europa.eu/eurostat/documents/3859598/5902521/KS-RA-07-015-EN.PDF
 
-92 / 111--- Page 93 ---
-
 [Extracted image: /home/user/tool-results/ocr/e03191ad-fbed-5460-ae10-f3de29385500/images/093-001-img-14.jpeg]
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-accelerate fast !
 
 the ones from Eurostat, which are generally regarded more precise. In spite they are fit for broad analysis and high level comparison.
 
-# GLOBAL
+#### GLOBAL
 
 |  Sector | Gross Operating Rate (%) | R&D Rate (%) | Energy Intensity (GWh / € bn) | CO₂ Intensity (kt CO₂ / € bn)  |
 | --- | --- | --- | --- | --- |
@@ -2858,7 +2158,7 @@ the ones from Eurostat, which are generally regarded more precise. In spite they
 |  Health & Social Work | 11,2 | 0,2 | 104 | 62  |
 |  Public Administration & Defence | 10,5 | 0,0 | 124 | 89  |
 
-# EUROPEAN UNION
+#### EUROPEAN UNION
 
 |  Sector | Gross Operating Rate (%) | R&D Rate (%) | Energy Intensity (GWh / € bn) | CO₂ Intensity (kt CO₂ / € bn)  |
 | --- | --- | --- | --- | --- |
@@ -2877,16 +2177,7 @@ the ones from Eurostat, which are generally regarded more precise. In spite they
 |  Health & Social Work | 13,9 | 0,1 | 51 | 23  |
 |  Public Administration & Defence | 10,1 | 0,0 | 62 | 30  |
 
-93 / 111--- Page 94 ---
-
 [Extracted image: /home/user/tool-results/ocr/e03191ad-fbed-5460-ae10-f3de29385500/images/094-001-img-15.jpeg]
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-accelerate fast !
 
 GLOBAL — Manufacturing Sub-Sectors
 
@@ -2928,16 +2219,7 @@ EU — Manufacturing Sub-Sectors
 |  Other Transport Equipment — ships, aircraft (C30) | 10,0 | 15,6 | 189 | 23  |
 |  Furniture, Other Mfg & Repair (C31–C33) | 10,0 | 2,6 | 262 | 23  |
 
-94 / 111--- Page 95 ---
-
 [Extracted image: /home/user/tool-results/ocr/e03191ad-fbed-5460-ae10-f3de29385500/images/095-001-img-16.jpeg]
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-accelerate fast !
 
 ### Appendix III
 
@@ -2962,16 +2244,7 @@ Technologies by country with respect to maturity, finance and likelihood of succ
 |  Industrial heat pumps (high-T, >150°C) | Japan, Switzerland | Netherlands, Germany, Sweden | 5 | 6 | 3 | 7,5 | Medium | High  |
 |  Multi-agent AI systems (MAS) | USA, China, UK, Canada | France | 5 | 2 | 3 | 2400,0 | High | High  |
 
-95 / 111--- Page 96 ---
-
 [Extracted image: /home/user/tool-results/ocr/e03191ad-fbed-5460-ae10-f3de29385500/images/096-001-img-17.jpeg]
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-accelerate fast !
 
 |  Advanced nuclear / SMRs | USA, China, UK, Canada | France | 6 | 7 | 2 | 25,0 | High | Medium  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2991,15 +2264,7 @@ accelerate fast !
 |  AI security platforms | USA, Israel, UK, Canada | Germany | 7 | 1 | 3 | n/a | High | High  |
 |  AI supercomputing infrastructure | USA, Taiwan, South | Germany | 9 | 0 | 5 | 500,0 | High | High  |
 
-96 / 111--- Page 97 ---
-
 [Non-Text]
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small, accelerate fast!
 
 |   | Korea, China |  |  |  |  |  |  |   |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3037,15 +2302,7 @@ Technologies by type of application opportunity by subsector
 |  CCUS in cement kilns |  |  |  |  |  |  | ⊕⊗ |   |
 |  Industrial heat pumps (high-T, >150°C) | ⊕⊕ | ⊕⊕ | ⊕⊕ |  | ⊕⊕ |  |  |   |
 
-97 / 111--- Page 98 ---
-
 [Non-Text]
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small, accelerate fast!
 
 |  Multi-agent AI systems (MAS) | [Extracted image: /home/user/tool-results/ocr/e03191ad-fbed-5460-ae10-f3de29385500/images/098-001-img-18.jpeg] |  |  |  | [Extracted image: /home/user/tool-results/ocr/e03191ad-fbed-5460-ae10-f3de29385500/images/098-002-img-19.jpeg] |  |  |   |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3068,15 +2325,7 @@ Think big, start small, accelerate fast!
 |  Preemptive cybersecurity |  |  |  |  | [Extracted image: /home/user/tool-results/ocr/e03191ad-fbed-5460-ae10-f3de29385500/images/098-030-img-47.jpeg] |  | [4K4K] | [4K4K]  |
 |  Total opportunities per sub-sector | [Extracted image: /home/user/tool-results/ocr/e03191ad-fbed-5460-ae10-f3de29385500/images/098-031-img-48.jpeg] | [Extracted image: /home/user/tool-results/ocr/e03191ad-fbed-5460-ae10-f3de29385500/images/098-032-img-49.jpeg] | [Extracted image: /home/user/tool-results/ocr/e03191ad-fbed-5460-ae10-f3de29385500/images/098-033-img-50.jpeg] | [Extracted image: /home/user/tool-results/ocr/e03191ad-fbed-5460-ae10-f3de29385500/images/098-034-img-51.jpeg] | [Extracted image: /home/user/tool-results/ocr/e03191ad-fbed-5460-ae10-f3de29385500/images/098-035-img-52.jpeg] | [Extracted image: /home/user/tool-results/ocr/e03191ad-fbed-5460-ae10-f3de29385500/images/098-036-img-53.jpeg] | [Extracted image: /home/user/tool-results/ocr/e03191ad-fbed-5460-ae10-f3de29385500/images/098-037-img-54.jpeg] | [Extracted image: /home/user/tool-results/ocr/e03191ad-fbed-5460-ae10-f3de29385500/images/098-038-img-55.jpeg]  |
 
-98 / 111--- Page 99 ---
-
 [Non-Text]
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small, accelerate fast!
 
 |  Technology | C25 | C26 | C27 | C28 | C29 | C30 | C31-33  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3100,15 +2349,7 @@ Think big, start small, accelerate fast!
 |  Collaborative sensing (AI + 5G) |  |  |  | ◎ ◎ | ◎ ◎ |  |   |
 |  GLP-1s for neurodegenerative disease |  |  |  |  |  |  |   |
 
-99 / 111--- Page 100 ---
-
 [Non-Text]
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small, accelerate fast!
 
 |  Base editing therapies |  |  |  |  |  |  |   |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3139,15 +2380,7 @@ Think big, start small, accelerate fast!
 |  C26 | Electronics & Optical Products | Computers, electronics, optical instruments, semiconductors  |
 |  C27 | Electrical Equipment | Motors, generators, batteries, wiring, lighting, appliances  |
 
-100 / 111--- Page 101 ---
-
 [Non-Text]
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small, accelerate fast!
 
 |  C28 | Machinery & Equipment n.e.c. | Industrial machinery, agricultural machines, machine tools  |
 | --- | --- | --- |
@@ -3164,16 +2397,7 @@ Think big, start small, accelerate fast!
 |  \( \checkmark \) | Generic relevance | Tech is product OF this sector but not decarb-related  |
 |  (empty) | No clear opportunity | No strong relevance for this sub-sector identified  |
 
-101 / 111--- Page 102 ---
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-accelerate fast !
-
-# Appendix IV
+### Appendix IV
 
 Technology clusters in the Netherlands
 
@@ -3182,30 +2406,12 @@ Technology clusters in the Netherlands
 |  Brainport Eindhoven | Eindhoven, Helmond, Veldhoven (Zuidoost-Brabant) | Halfgeleiders / semicon, photonics, high-tech systems & materialen (HTSM), additive manufacturing, AI, automotive, medische technologie, defensie | OEM's en system integrators (ASML, NXP, Philips, VDL, DAF), high-tech maakindustrie, semicon supply chain (~63 bedrijven, ca. 76% van NL semicon-werkgelegenheid), deep tech start-ups | HTSM-topsector regio: ~76.000 banen; campus High Tech Campus Eindhoven: ~12.000 | 76.000 | 12.000 | TU Eindhoven (TU/e), Fontys Hogeschole n, Summa College, TNO Holst Centre, Brainport Industries Campus, High Tech Campus Eindhoven  |
 |  Leiden Bio Science Park (LBSP) | Leiden / Oegstgeest | Biotechnologie, farma, vaccins, medicijnontwikkeling, oncologie, personalised medicine, diagnostiek | Big pharma & biotech (Janssen, Astellas, Bristol Myers Squibb, Galapagos, Pharming), CRO's, start-ups/scale-ups, lab services (Eurofins, BaseClear) | ~27.000 professionals bij ca. 519 organisaties (campus-niveau) | 27.000 | 27.000 | Universiteit Leiden, LUMC, Naturalis Biodiversity Center, TNO, SRON, CHDR, Leidse Instrument makers School (LiS), Hogeschool Leiden  |
 
-102 / 111--- Page 103 ---
-
-# Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-accelerate fast !
-
 |  TU Delft Campus / YES!Delft | Delft | Quantum, robotica, lucht- en ruimtevaart, cleantech, AI, biotech, microelectronics | Tech start-ups & scale-ups (>300), deep-tech spin-offs, ingenieursbureaus | ~10.000 (campus + spin-offs op campus) | 10.000 | 10.000 | TU Delft, TNO, QuTech, Deltares, Reactor Instituut Delft  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  NL Space Campus | Noordwijk | Ruimtevaart, satelliettechnologie, aardobservatie, navigatie, photonics | Ruimtevaartbedrijven, system integrators, ESA-toeleveranciers, start-ups | ~2.500 - 3.000 (campus-niveau, incl. ESA-ESTEC) | 2.750 | 2.750 | ESA-ESTEC, SRON (deels), TU Delft Space Institute (samenwerking)  |
 |  Health Valley / Novio Tech Campus | Nijmegen | Medische technologie, semicon (RF/power), life sciences, e-health | Medtech (NXP, Ampleon), zorgtechnologie, biotech start-ups | ~5.000 op Novio Tech Campus; bredere Health Valley regio veel groter | 5.000 | 5.000 | Radboud Universiteit, Radboudumc, HAN University of Applied Sciences  |
 |  Kennispark Twente | Enschede / Hengelo | Nanotechnologie, photonics, smart manufacturing, MedTech (ChipTech, MedTech), security & IT | Spin-offs (>1.000 sinds oprichting), high-tech mkb, smart industry, ca. 480 bedrijven | ~13.000 banen (campus-niveau, gebiedsstrategie 2026) | 13.000 | 13.000 | Universiteit Twente, Saxion Hogeschool, ROC van Twente, MESA+ Institute, TNO, Demcon, High Tech Factory  |
 |  Chemelot (industrieterrein + Brightlands Campus) | Sittard-Geleen (Limburg) | Chemie, materialen, biobased & circulaire chemie, polymeertechnologie, gezondheid | DSM/Covestro/SABIC/OCI-omgeving, chemiebedrijven, R&D start-ups op campus, >200 bedrijven | Industrieterrein ~8.500 + Brightlands Campus ~3.000 = ~11.500 totaal; campus-only Brightlands ~3.000 | 11.500 | 3.000 | Universiteit Maastricht (Brightlands), TU/e (samenwerking), RWTH Aachen, Brightlands Innovation Factory  |
-
-103 / 111--- Page 104 ---
-
-# Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-accelerate fast !
 
 |  Brightlands Maastricht Health Campus | Maastricht | Regeneratieve geneeskunde, medtech, biomedische data, precisiegeneeskunde, kweekvlees | Medtech/biotech start-ups, klinische research, Mosa Meat (cellular agriculture) | ~3.000 (campus-niveau) | 3.000 | 3.000 | Universiteit Maastricht, MUMC+  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3214,16 +2420,7 @@ accelerate fast !
 |  Amsterdam Science Park | Amsterdam - Watergraafsmeer | Al, quantum, ICT, life sciences, hoge-energie fysica | Tech start-ups, software, fintech, biotech | ~7.500 (campus-niveau) | 7.500 | 7.500 | UvA, VU, CWI, Nikhef, AMOLF, ARCNL, SURF  |
 |  TOTAAL |  |  |  |  | 180.750 | 94.250 |   |
 
-104 / 111--- Page 105 ---
-
-**Volt Engineers**
-
-www.voltengineers.org
-
-*Think big, start small,  
-accelerate fast !*
-
-## Appendix V
+### Appendix V
 
 ### Samenvatting Volt analyse Wennink rapport
 
@@ -3232,84 +2429,29 @@ accelerate fast !*
 |  Overkoepelend: Europees perspectief | - Vertaling Draghi-rapport naar NL-context - Pleit voor Europese kapitaalmarktunie en voltooien interne markt - Grote rol voor nationale investeringsbanken - Focus op concurrentiepositie EU vs. VS/China | - Eens met urgentie EU-kapitaalmarktunie en interne markt - Eens met meer EU-kapitaal voor innovatie - Eens met EU-connectiviteit tussen steden/universiteiten | - Volt wil sterkere rol voor Europese Investeringsbank (EIB), niet nationale banken - Volt wil Horizon Europe-budget verdriedubbelen - Volt: andere EU-landen als partners, niet concurrenten - Volt wil vasthouden aan Stabiliteits- en Groeipact + gezamenlijke EU-schuld | Ja - randvoorwaarde  |
 |  Overkoepelend: Brede welvaart vs. BBP | - Wennink gebruikt BBP-groei als kompas - Veronderstelt dat economische groei automatisch leidt tot brede welvaart - Sterke focus op arbeidsproductiviteit | - Eens met urgentie van innovatie en investeringen | - Volt wil 'brede welvaart' als kompas (sociaal + milieu) - Volt: circulariteit en duurzaamheid ontbreken volledig - Volt: arbeidsproductiviteit moet emissies meenemen - Volt: klimaatadaptatie cruciaal (Triple A-rating) - Volt: ook zorg en onderwijs hebben intrinsieke waarde | Ja - kader voor industriebeleid  |
 
-105 / 111--- Page 106 ---
-
-# Volt Engineers
-
-www.voltengineers.org
-
-*Think big, start small,  
-accelerate fast !*
-
 |  Overkoepelend: Strategische autonomie/relevant ie | - Wennink kiest voor 'strategische relevantie': uitblinken in enkele technologieën - Gebaseerd op klassieke comparatieve voordelen | - Eens met behoefte aan bewuste pan-Europese industriepolitiek - Eens met balanceren van strategische autonomie met innovatie ('creative destruction') | - Volt kiest voor strategische autonomie + diversificatie - Volt: relevantie alleen is onvoldoende in huidige geopolitiek - Volt benadrukt internationale rol van de euro (ontbreekt bij Wennink) - Volt wil moeilijke keuzes maken (bv. Tata Steel sluiten) | Ja - kern industriebeleid  |
 | --- | --- | --- | --- | --- |
 |  Overkoepelend: (De)regulering en vergunningen | - Sluit aan bij Europese deregulerings-agenda - Pleit voor nationale strategie ruimtegebruik (vooral economisch) - Geen nationale regels boven EU-regels - altijd harmonisatie | - Eens met vereenvoudiging regelgeving - Eens met meer centrale coördinatie ruimtelijke ordening - Eens met versnellen vergunningen | - Volt verzet zich tegen blanket-deregulering - Volt: balans tussen natuur, woningbouw, industrie - Volt: ambitieuzer nationaal beleid mag als EU-regels te zwak zijn - Volt: deregulering rond duurzaamheid/digit-aal/financieel met extra zorg beoordelen | Ja - randvoorwaarde  |
 |  Overkoepelend: Innovatiekeuzes | - Strategische domeinen: digitalisering, defensie, energie/klimaat, life sciences - Sterke focus op AI en chips | - Eens met de vier strategische domeinen - Eens met urgentie van innovatie | - Volt: onduidelijk hoe specifieke technologieën zijn gekozen - Volt: meer aandacht voor nanotech, quantum, fotonica (waar EU al vooroploopt) - Volt: minder geloof dat EU AI-koploper wordt - Volt: Energie/Klimaat-investeringen lijken | Ja - kern industriebeleid  |
-
-106 / 111--- Page 107 ---
-
-# Volt Engineers
-
-www.voltengineers.org
-
-*Think big, start small,  
-accelerate fast !*
 
 |   |  |  | te chemie- gedreven; meer nadruk op batterijen, kritieke metalen recycling |   |
 | --- | --- | --- | --- | --- |
 |  Onderwijs en arbeidsmarkt | - R&D naar minimaal 3% BBP - Digitale vaardigheden in curriculum - Stimuleren STEM, meer vrouwen in STEM - Internationale talenten aantrekken - Recentralisatie onderwijssysteem - Beperken instroom 'minder nuttige' studies - Eén nationale TTO - Flexicurity-model | - Eens met 3% R&D-norm - Eens met digitale geletterdheid en programmeren in curriculum - Eens met stimuleren STEM en vrouwen in STEM - Eens met aantrekken internationaal talent - Eens met verminderen bureaucratie in onderwijs | - Volt wil breder curriculum: burgerschap, mediawijsheid, klimaat, diversiteit (bv. Frankrijk, Zweden, IJsland) - Volt tegen beperken toegang non-STEM-studies - Volt: vertrouwen in leraren ipv. top-down sturing - Volt: EU-strategie voor talent (job tinder), niet alleen NL - Volt: nadruk op leven lang leren - Volt: Europese Al-skills-funding gebruiken | Deels - randvoorwaarde voor industriebeleid  |
 |  Goedkope energie | - Goedkope energie als groeivoorwaarde - Gas en gascentrales in energiemix - Energieprijzen op niveau DE/BE - Géén nationale CO2-heffing - Oplossen netcongestie - CfD, CBAM, dumpingbescherming | - Eens met aanpakken netcongestie - Eens met flexibele tarieven en piekprijzen - Eens met minimum EU-energiebelasting - Eens met CfD, CBAM en dumpingbescherming - Eens met meer bewuste industriepolitiek | - Volt: geen nieuwe gascentrales, wel kernenergie + zon/wind - Volt: vóór nationale CO2-heffing - Volt: schrap alle energiebelasting-uitzonderingen - Volt: gezamenlijke EU-elektriciteitscapaciteitsmarkt - Volt: lokale energiecoöperaties (ontbreekt bij Wennink) - Volt: alleen groene versies | Ja - kern industriebeleid  |
 
-107 / 111--- Page 108 ---
-
-**Volt Engineers**
-
-www.voltengineers.org
-
-*Think big, start small,  
-accelerate fast !*
-
 |   |  |  | energie-intensieve industrie • Volt: Tata Steel mag sluiten |   |
 | --- | --- | --- | --- | --- |
 |  Economische infrastructuur | • Grensoverschrijdende verbindingen (Brainport - Leuven/Dresden) • Verduurzaming en aansluiting Rotterdamse haven met Duitsland • Uitbreiding Schiphol • Vliegbelasting • Investeren in digitale infrastructuur | • Eens met grensoverschrijdende kennishubs • Eens met duurzamer maken Rotterdamse haven • Eens met vliegbelasting (Volt wil kerosineheffing) • Eens met investeren in digitale infrastructuur | • Volt sterk tegen uitbreiding Schiphol (max 400.000 vluchten) • Volt tegen opening Lelystad Airport • Volt: connectiviteit tot voorbij directe regio plannen • Volt: kanttekening bij ruimtegebruik datacenters | Ja - randvoorwaarde  |
 |  Mobiliseren van investeringen | • 1,5% groeidoelstelling • Veel publiek kapitaal voor mobiliseren privaat kapitaal • EU Capital Markets Union vóór 2028 • Benutten Nederlandse spaargelden (bv. ISK Zweeds model) • Verlagen marginaal vpb-tarief • Fiscale stimulansen voor innovatie | • Eens met urgentie verbeteren toegang risicokapitaal • Eens met EU Capital Markets Union vóór 2028 • Eens met 'coalition of the willing' • Eens met fiscale stimulansen voor innovatie (mits effectief) • Eens met meer EU-brede kapitaalbenutting | • Volt verwerpt 1,5% BBP-groei als doel • Volt: focus meer op (publieke) R&D dan op kapitaalinvesteringen (hogere ROI) • Volt: méér investeren in onderwijs • Volt: voorzichtig met veel publiek kapitaal voordat fragmentatie EU-markt is opgelost • Volt tegen verlagen marginaal vpb-tarief (te generiek) • Volt vóór EU safe assets / Eurobonds | Ja - kern industriebeleid  |
 
-108 / 111--- Page 109 ---
-
-# Volt Engineers
-
-www.voltengineers.org
-
-*Think big, start small,  
-accelerate fast !*
-
 |  Bestuur en governance | - Commissaris voor economische groei - Investeringsraad (zonder extra bestuurslagen) - Aanpakken van 'verkokering' ministeries - Vereenvoudigen toeslagenstelsel - Versnelling digitalisering | - Eens met diagnose: verkokering, complexiteit toeslagen - Eens met urgentie digitalisering overheid - Eens met interministeriële units voor grote opgaven | - Volt: groot democratisch risico bij commissaris/investeringsraad buiten ambtenarij - Volt: representatie alleen werkgevers, geen vakbonden/milieu = ondemocratisch - Volt vóór 'generatietoets' en jongerenraad - Volt: minister voor Digitale Zaken ipv. commissaris - Volt: Iers lobbyregister-model | Nee - bestuurlijk kader  |
 | --- | --- | --- | --- | --- |
 |  Investeringsdomein 1: Digital & AI | - Strategisch belang digitalisering - > €150 mld investeringen nodig - AI-fabrieken, quantum, fotonica, halfgeleiders - Vermindering afhankelijkheid Microsoft/VS-cloud - Versimpelen regelgeving en vergunningen - Geen nadruk op fundamentele rechten | - Eens met digitalisering als strategisch domein - Eens dat investeringen NL alleen overstijgen → EU-coördinatie - Eens met versterken chipsector (ASML, NXP) - Eens met zorgen over MS/VS-afhankelijkheid | - Volt: striktere maatschappelijke voorwaarden aan publiek geld (geen 'lekken' naar VS-overnames) - Volt: nadruk op democratische controle, AI-grondrechtentoets, deepfake-bescherming - Volt: Minister voor Digitale Zaken - Volt: privacy als kernwaarde, niet als barrière - Volt: investeren in Europese non-profit social media (Mastodon) - Volt: 'Rijkscloud', hervorming Markt en Overheid - Volt tegen blanket-deregulering | Ja - kern industriebeleid  |
-
-109 / 111--- Page 110 ---
-
-Volt Engineers
-
-www.voltengineers.org
-
-Think big, start small,
-accelerate fast !
 
 |  Investeringsdomein 2: Veiligheid en weerbaarheid (defensie) | • Verhoging defensiebudget • Overheid als launching customer • NL van leverancier naar OEM (niche/dual-use) • Nederlands DARPA • Investeringen in Europese satellietcapaciteit | • Eens met versterken Europese defensie en R&D • Eens met overheid als launching customer • Eens met satellietcapaciteit (Galileo, Copernicus) • Eens met dual- use-focus | • Volt: gemeenschappelijke EU-inkoop ipv. nationaal (schaalvoordelen) • Volt: Euregionale clusters met specifieke niches • Volt: DARPA op EU-niveau, niet nationaal • Volt: leren van Oekraïense defensie-industrie • Volt: bescherming satellietnetwerken via collectieve EU- defensiestandaarde n | Ja - kern industriebeleid  |
 | --- | --- | --- | --- | --- |
 |  Investeringsdomein 3: Energie & Klimaattechnologie | • Cleantech, electrolysers, SMR, groene chemie • > 50% van investeringen naar chemische projecten • Strenge regels rond afval (circulair) • Hoge elektriciteitskosten chemische sector als probleem | • Eens met cleantech, electrolysers, SMR, groene chemie • Eens met 'triple win' (autonomie + duurzaamheid + verdienpotentieel) • Eens met strengere regels in afvalgebruik | • Volt: te zware lobby-invloed chemische sector • Volt: meer naar batterijtechnologie • Volt: investeren in zeldzame aardmetalen (recycling + vervanging) • Volt: focus op vermindering afhankelijkheden | Ja - kern industriebeleid  |
 |  Investeringsdomein 4: Life Sciences en biotech | • Strategisch domein • Structurele lange- termijninvesteringe n • Biotech Nexus met Scale-Out Fund • Nationale governance + minder restrictieve AVG • Datadeling en EHDS-pilots • AI in zorg | • Eens met biotech als strategisch domein • Eens met structurele lange- termijninvesteringe n • Eens met geïntegreerd nationaal ecosysteem • Eens met datadeling/EHDS • Eens met AI als kwaliteitsverbeteraa r zorg | • Volt: maatschappelijke voorwaarden aan publiek geld (publiek eigendom/licenties) • Volt: Europees fonds voor onrendabele maar maatschappelijk cruciale medicijnen • Volt: Biotech Nexus als NL-hub binnen BE/DE/NL + Nordics-cluster • Volt: privacy + EU- | Ja - kern industriebeleid  |
 
-110 / 111--- Page 111 ---
-
-**Volt Engineers**
-www.voltengineers.org
-
-*Think big, start small,
-accelerate fast !*
-
 |   |  | toezicht bij gezondheidsdata (modellen Denemarken/Estlan d) • Volt: e-health en preventie ontbreken volledig in Wennink |   |
 | --- | --- | --- | --- |
-
-111 / 111
