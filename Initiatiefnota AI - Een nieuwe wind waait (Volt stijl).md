@@ -1,4 +1,3 @@
----
 
 # Volt | Initiatiefnota: Een nieuwe wind waait
 *Hoe de politiek richting moet geven aan kunstmatige intelligentie (AI)*
