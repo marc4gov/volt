@@ -6,6 +6,6 @@ AI verandert Nederland sneller dan de politiek stuurt. Daarom publiceren we vand
 
 2. **Initiatiefnota Toekomstbestendige Industrie en Groene Economie** — het **HOE**: het knooppunt (SMR + datacenter + restwarmte + waterstuwing) als motor van industrievernieuwing. 30 MW netruimte, 115 kt CO₂-reductie en €15 mln/jaar besparing, doorrekendbaar in het open rekenmodel. [Lees hier](Initiatiefnota%20Toekomstbestendige%20Industrie%20en%20Groene%20Economie%20(Volt%20stijl).md)
 
-3. **Volt en de industrie (24 november 2026)** — de **onderbouwing**: het Volt Engineers-rapport (111 pp., versie 24.11.26) waar beide nota's op voortbouwen. [Bron](industriepolitiek.md)
+3. **Volt en de industrie (18 december 2026)** — de **onderbouwing**: het Volt Engineers-rapport (versie 18.12.26, compacte structuur: hoofdstuk 1-7 + zes bijlagen) waar beide nota's op voortbouwen. [Bron](industriepolitiek.md)
 
 De kabinetsvisie van 6 november en het AI Deltaplan missen de fysieke samenhang. Volt levert het completere plaatje: van chip tot net tot koelwater. **5 voor 12.**
