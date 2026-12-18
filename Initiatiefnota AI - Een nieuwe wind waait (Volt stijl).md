@@ -291,5 +291,5 @@ December 2026 | [www.voltnederland.org](https://www.voltnederland.org) · Volt E
 - Schlatter, J. et al. (2025), "Shutdown resistance in large language models", arXiv:2509.14260
 - ECB (2026), "AI and the Euro Area Economy"; EEA (2026); Huang, K. et al. (2024), *Nature Medicine*
 - Passchier, R. (2021), *Artificiële Intelligentie en de Rechtsstaat*; High-Level Expert Group on AI (EU, 2018)
-- Volt Engineers, *Industriepolitiek AI VOLT EU+NL* (24 nov. 2026) incl. rekenmodel knooppunt; Congrespresentatie Volt-NL, Utrecht, 14 nov. 2026
+- Volt Engineers, *Industriepolitiek AI VOLT EU+NL* (18 dec. 2026) incl. rekenmodel knooppunt; Congrespresentatie Volt-NL, Utrecht, 14 nov. 2026
 - Opvolgende initiatiefnota: *"Toekomstbestendige industrie en groene economie (door middel van AI)"*
