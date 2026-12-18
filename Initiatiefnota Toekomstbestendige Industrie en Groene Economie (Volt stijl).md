@@ -110,7 +110,7 @@ Afbouwen zonder herbestemming is verlies. Het IJmond-terrein is eenmalig: zeehav
 
 ### De doorrekening (feiten, geen fictie)
 
-Het rekenmodel (Excel-bijlage, *Fase 3 - Rekenmodel knooppunt v1.0*) vergelijkt vier varianten met dezelfde installaties los van elkaar. Kernuitkomsten per jaar, afgerond:
+Het rekenmodel (Excel-bijlage, *Rekenmodel knooppunt - 18.12.26*) vergelijkt vier varianten met dezelfde installaties los van elkaar. Kernuitkomsten per jaar, afgerond:
 
 | **Uitkomst** | **V1** (Groningen-schaal, geen SMR) | **V3** (EU-gigafabriek, geen SMR) | **V4** (gigafabriek + SMR) |
 |---|---|---|---|
@@ -119,7 +119,7 @@ Het rekenmodel (Excel-bijlage, *Fase 3 - Rekenmodel knooppunt v1.0*) vergelijkt 
 | Netcapaciteit vrij (MW) | 0,4 | 29 | 129 |
 
 - **Vergroening: ja.** Elke variant vermijdt CO₂. Ter vergelijking: de hele glastuinbouw stoot ca. 5,2 Mt per jaar uit.
-- **Restwarmte loont nu al.** Bij een gigafabriek is het knooppunt ca. **€15 mln per jaar goedkoper** dan losse installaties. Of het loont hangt vooral af van de prijs van gaswarmte — en dus van de **CO₂-heffing** (bouwsteen 5).
+- **Restwarmte kan nu al lonen — onder voorwaarden.** Bij een gigafabriek (nieuwbouw met vloeistofkoeling, afnemers dichtbij, afnamecontract vooraf) is het knooppunt ca. **€15 mln per jaar goedkoper** dan losse installaties. Of het loont hangt vooral af van de prijs van gaswarmte — en dus van de **CO₂-heffing** (bouwsteen 5). De toets in het rekenmodel van 18.12 laat zien dat de besparing overeind blijft bij een koudere bron (30 °C) of tegenvallende afname.
 - **De SMR loont pas bij seriebouw en goedkoop kapitaal.** Bij de eerste exemplaren (ca. €14.000 per kWe, 7% kapitaalkosten) kost het €60-110 mln per jaar extra; bij seriebouw (€5.000-7.500 per kWe) en staatsfinanciering (ca. 3%) slaat dat om naar winst. Daarom begint het knooppunt **zonder** SMR.
 - **De dirigent levert vooral netruimte op.** Verschuifbare datacenterlast maakt bij een gigafabriek ca. **30 MW netcapaciteit** vrij: ca. €2,6 mln per jaar aan netverzwaring.
 
@@ -200,7 +200,7 @@ December 2026 | [www.voltnederland.org](https://www.voltnederland.org) · Volt E
 **Kernconclusie:** Europa heeft de onderkant en de bovenkant van de AI-keten in handen; de VS beheerst het midden (23 cellen vs. EU/NL 11). Sterkst: halfgeleiders en voedsel- en klimaattechnologie. Grootste kloof: defensie (kans aanwezig, positie niet — inkoop is de hefboom).
 
 #### Appendix III: Bronnen (selectie)
-- Volt Engineers, *Industriepolitiek AI VOLT EU+NL*, 24 november 2026 (hoofddocument + rekenmodel *Fase 3 - Rekenmodel knooppunt v1.0.xlsx*)
+- Volt Engineers, *Industriepolitiek AI VOLT EU+NL*, 18 december 2026 (hoofddocument + rekenmodel *Rekenmodel knooppunt - 18.12.26.xlsx*)
 - Congrespresentatie Volt Engineers, *Toekomstbestendige industrie en groene economie (door middel van AI)*, Volt-NL congres, Utrecht, 14 november 2026
 - Opdracht initiatiefnota TK-fractie, *Toekomstbestendige industrie en groene economie*
 - Initiatiefnota Volt, *Hoe de politiek richting moet geven aan kunstmatige intelligentie (AI)*, juni 2026
